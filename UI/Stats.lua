@@ -26,7 +26,8 @@ local SUNDER_ABOUT = "Against an elite this counts your own Sunder Armor: %d sta
   "paid out of this number. That's why it's higher than against a normal enemy, where none is counted: it dies before the " ..
   "stacks pay for themselves."
 local ROWS, ROW_H, TOP = 18, 18, -122
-local NAME_W, HAVE_W, ADDS_W, SAME_W, CAP_X = 150, 72, 62, 92, 390
+local NAME_W, HAVE_W, ADDS_W, SAME_W, CAP_X = 150, 72, 58, 78, 372
+local HAVE_X, ADDS_X, SAME_X = NAME_W, NAME_W + HAVE_W, NAME_W + HAVE_W + ADDS_W + 12
 local CONTROLS_X = 116
 local SMALL = 0.0005
 local SHARE = 0.05
@@ -125,6 +126,26 @@ local function ShowRow(row)
   GameTooltip:Show()
 end
 
+local function Row(pane, r)
+  local list = pane.list
+  local row = CreateFrame("Button", nil, list.content)
+  row:SetSize(list.width, ROW_H)
+  row:SetPoint("TOPLEFT", 0, -(r - 1) * ROW_H)
+  row.pane = pane
+  row.shade = row:CreateTexture(nil, "BACKGROUND")
+  row.shade:SetAllPoints()
+  row.shade:SetColorTexture(1, 1, 1, 0.05)
+  row.head = Text(row, "KorkronPlannerFontNormal", 0, -3, list.width, "LEFT", true)
+  row.name = Text(row, "KorkronPlannerFontHighlight", 8, -2, NAME_W - 8, "LEFT", true)
+  row.have = Text(row, "KorkronPlannerFontHighlight", HAVE_X, -2, HAVE_W, "RIGHT", true)
+  row.adds = Text(row, "KorkronPlannerFontHighlight", ADDS_X, -2, ADDS_W, "RIGHT", true)
+  row.same = Text(row, "KorkronPlannerFontHighlightSmall", SAME_X, -3, SAME_W, "LEFT", true)
+  row.cap = Text(row, "KorkronPlannerFontHighlightSmall", CAP_X, -3, list.width - CAP_X, "LEFT", true)
+  row:SetScript("OnEnter", function(self) KP.Safe(ShowRow, self) end)
+  row:SetScript("OnLeave", function() GameTooltip:Hide() end)
+  pane.rows[r] = row
+end
+
 function Pane.Create(parent, width, height)
   local pane = CreateFrame("Frame", nil, parent)
   pane:SetSize(width, height)
@@ -155,37 +176,21 @@ function Pane.Create(parent, width, height)
   pane.who:SetText("Who's tanking it")
   pane.tanking = Choice("I'm tanking it", CONTROLS_X, -72, 130, function() KorkronPlannerCharDB.simNotHit = false end)
   pane.notTanking = Choice("Someone else is", CONTROLS_X + 134, -72, 130, function() KorkronPlannerCharDB.simNotHit = true end)
-  local haveX, addsX, sameX = NAME_W, NAME_W + HAVE_W, NAME_W + HAVE_W + ADDS_W + 12
-  pane.heads = { have = Text(pane, "KorkronPlannerFontNormalSmall", haveX, TOP + 16, HAVE_W, "RIGHT"),
-    adds = Text(pane, "KorkronPlannerFontNormalSmall", addsX, TOP + 16, ADDS_W, "RIGHT"),
-    same = Text(pane, "KorkronPlannerFontNormalSmall", sameX, TOP + 16, SAME_W),
+  pane.heads = { have = Text(pane, "KorkronPlannerFontNormalSmall", HAVE_X, TOP + 16, HAVE_W, "RIGHT"),
+    adds = Text(pane, "KorkronPlannerFontNormalSmall", ADDS_X, TOP + 16, ADDS_W, "RIGHT"),
+    same = Text(pane, "KorkronPlannerFontNormalSmall", SAME_X, TOP + 16, SAME_W),
     cap = Text(pane, "KorkronPlannerFontNormalSmall", CAP_X, TOP + 16, width - CAP_X) }
   pane.heads.have:SetText("You have")
   pane.heads.adds:SetText("+1 adds")
   pane.heads.same:SetText("Same worth as")
   pane.heads.cap:SetText("Until a cap")
+  pane.list = KP.ScrollList.Create(pane, width, ROWS * ROW_H)
+  pane.list:SetPoint("TOPLEFT", 0, TOP)
   pane.rows = {}
-  for r = 1, ROWS do
-    local row = CreateFrame("Button", nil, pane)
-    row:SetSize(width, ROW_H)
-    row:SetPoint("TOPLEFT", 0, TOP - (r - 1) * ROW_H)
-    row.pane = pane
-    row.shade = row:CreateTexture(nil, "BACKGROUND")
-    row.shade:SetAllPoints()
-    row.shade:SetColorTexture(1, 1, 1, 0.05)
-    row.head = Text(row, "KorkronPlannerFontNormal", 0, -3, width, "LEFT", true)
-    row.name = Text(row, "KorkronPlannerFontHighlight", 8, -2, NAME_W - 8, "LEFT", true)
-    row.have = Text(row, "KorkronPlannerFontHighlight", haveX, -2, HAVE_W, "RIGHT", true)
-    row.adds = Text(row, "KorkronPlannerFontHighlight", addsX, -2, ADDS_W, "RIGHT", true)
-    row.same = Text(row, "KorkronPlannerFontHighlightSmall", sameX, -3, SAME_W, "LEFT", true)
-    row.cap = Text(row, "KorkronPlannerFontHighlightSmall", CAP_X, -3, width - CAP_X, "LEFT", true)
-    row:SetScript("OnEnter", function(self) KP.Safe(ShowRow, self) end)
-    row:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    pane.rows[r] = row
-  end
+  for r = 1, ROWS do Row(pane, r) end
   pane.foot = Text(pane, "KorkronPlannerFontDisableSmall", 0, TOP - ROWS * ROW_H - 4, width - 10)
-  pane.foot:SetText("Hover a line for more. Your item tooltips and bag arrows judge gear by these numbers. Procs, \"Use:\" " ..
-    "effects and set bonuses aren't counted.")
+  pane.foot:SetText("Hover a line for more. Your item tooltips and bag arrows judge gear by these numbers, set bonuses and " ..
+    "\"Use:\" effects included. Procs (\"Chance on hit\") and bonuses that change an ability aren't counted.")
   return pane
 end
 
@@ -196,6 +201,7 @@ local function SetShown(pane, controls, list)
   pane.tanking:SetShown(controls)
   pane.notTanking:SetShown(controls)
   for _, head in pairs(pane.heads) do head:SetShown(list) end
+  pane.list:SetShown(list)
   for _, row in ipairs(pane.rows) do row:SetShown(list) end
   pane.foot:SetShown(list)
 end
@@ -246,6 +252,8 @@ end
 local function ShowList(pane, W)
   local lines = Lines(pane, W)
   pane.heads.cap:SetShown(pane.turns ~= nil)
+  for r = #pane.rows + 1, #lines do Row(pane, r) end
+  pane.list.content:SetHeight(#lines * ROW_H)
   local shaded = false
   for r, row in ipairs(pane.rows) do
     local line = lines[r]

@@ -219,5 +219,5 @@ KP:On("PLAYER_LOGIN", function()
     KP:Print(("datamine: %d items not read yet, so it reads them."):format(Unread()))
     db.on = true
   end
-  if DB().on then KP.After(15, Start) end
+  if DB().on then KP.After(15, function() if DB().on then Start() end end) end
 end)

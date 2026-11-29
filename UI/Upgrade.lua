@@ -276,13 +276,20 @@ local function Judged(W, link, item, hand, diff)
   return worth, { v = worth.v - total.v, e = worth.e - total.e, d = worth.d - total.d }, hands
 end
 
-local function OneHandSlot(id, link, W, mainWorn, role)
+local function Swap(id, link, hand, worn, counts)
+  local diff = Combine(Parts(id, link, hand), worn.parts, -1)
+  local use = Combine(UseOf(id), worn.use, -1)
+  local sets, setParts = SetChange(counts, worn.ids, id)
+  return Combine(Combine(diff, use, 1), setParts, 1), diff, use, sets
+end
+
+local function OneHandSlot(id, link, W, mainWorn, role, counts)
   local offID = Worn(17)
   local off = offID and KP.Items[offID]
   if not (off and OFF_HAND_WEAPON[off[1]]) then return "mainHand", mainWorn end
   local offWorn, item = WornItem(17, W), KP.Items[id]
-  local inMain = Judged(W, link, item, "mainHand", Combine(Parts(id, link, "mainHand"), mainWorn.parts, -1))
-  local inOff = Judged(W, link, item, "offHand", Combine(Parts(id, link, "offHand"), offWorn.parts, -1))
+  local inMain = Judged(W, link, item, "mainHand", (Swap(id, link, "mainHand", mainWorn, counts)))
+  local inOff = Judged(W, link, item, "offHand", (Swap(id, link, "offHand", offWorn, counts)))
   if Better(inOff, inMain, role) then return "offHand", offWorn end
   return "mainHand", mainWorn
 end
@@ -356,11 +363,8 @@ local function Compare(link)
   end
   if why then return nil, why, build end
   local hand = HAND[INV[item[1]][1]]
-  if item[1] == "oneHand" then hand, replaced = OneHandSlot(id, link, W, replaced, role) end
-  local diff = Combine(Parts(id, link, hand), replaced.parts, -1)
-  local use = Combine(UseOf(id), replaced.use, -1)
-  local sets, setParts = SetChange(counts, replaced.ids, id)
-  local all = Combine(Combine(diff, use, 1), setParts, 1)
+  if item[1] == "oneHand" then hand, replaced = OneHandSlot(id, link, W, replaced, role, counts) end
+  local all, diff, use, sets = Swap(id, link, hand, replaced, counts)
   local total, rest, hands = Judged(W, link, item, hand, all)
   return { build = build, role = role, W = W, item = item, replaced = replaced, diff = diff, use = use, sets = sets,
     total = total, all = all, rest = rest, hands = hands, from = from, level = level }

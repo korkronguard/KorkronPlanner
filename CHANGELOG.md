@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.32.4
+
+- **Tooltips and bag arrows count a set bonus a one-handed weapon would break.** If you fight with two weapons that make a
+  set together (Dal'Rend's Sacred Charge and Tribal Guardian: +50 attack power), a one-handed weapon now counts losing that
+  bonus in either hand. It used to leave it out, so a weapon could show as an upgrade when it was a downgrade.
+- **The Stats tab shows every stat.** Its list scrolls now. Some builds have more lines than the tab had room for, every
+  healer's among them, and the last ones were left out: a Discipline or Holy Priest never saw the "Staying alive" stats.
+  The note under the list now says what item tooltips count: set bonuses and "Use:" effects do, procs ("Chance on hit")
+  don't.
+- **No more error on the DPS tab for a Rogue holding a tool** (an Arclight Spanner, a Mining Pick): hovering a number shows
+  its white hits, how long a fight lasts and your energy.
+
 ## 0.32.3
 
 - **Survival now follows the game's combat rules.** A block takes your Block Value off the hit; it used to count as if
