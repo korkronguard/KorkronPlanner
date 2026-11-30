@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.33.0
+
+- **Your fights now help check the planner's healing and mana too, not just its damage.** With sharing on, the addon has
+  added up the fights you win alone against one enemy. It now counts every fight: pulls of two or more, fights you lose
+  or leave, and fights in a group, a dungeon or a raid. For each it also notes your own healing and shields by ability,
+  the damage you took, your mana before and after, and how long you rested between fights. In a group only your own
+  numbers are read, never anyone else's. Nothing is counted in battlegrounds or arenas.
+- **The spell that starts a fight now counts with it.** The game finishes that cast just before combat begins, so it
+  was missed: a Priest who opened with Mind Blast looked as if each Mind Blast hit twice as hard as it does.
+- You'll see the sharing notice once more, since it now says what's counted. **/kp share off** stops all of it.
+
 ## 0.32.4
 
 - **Tooltips and bag arrows count a set bonus a one-handed weapon would break.** If you fight with two weapons that make a

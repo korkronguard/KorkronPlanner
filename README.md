@@ -93,17 +93,21 @@ A minute after you log in, it also checks the planner against the game, by itsel
   sent (usually none), with a note that your class was checked
 - the descriptions of the spells you know, once each (and again when you learn a new rank)
 
-And it adds up the fights you fight on your own, outdoors, so the planner's damage numbers can be checked against real
-fights without anyone sending combat logs:
+And it adds up your fights, alone, in a group, in dungeons and in raids, so the planner's damage, healing and mana
+numbers can be checked against real fights without anyone sending combat logs:
 
-- how long they lasted, how many attacks hit, missed, were dodged, parried or blocked, and how many were critical or
-  glancing (counted from the game's floating combat numbers)
-- your damage by ability and the damage you took, read from the game's own damage meter after each fight
+- how long they lasted, how long you rested between them, and the spells you cast
+- your own damage, healing and shields by ability, and the damage you took, read from the game's own damage meter after
+  each fight (only your own numbers, never anyone else's in your group)
+- your mana before and after each fight
+- how many attacks hit, missed, were dodged, parried or blocked, and how many were critical, glancing or crushing
+  (counted from the game's floating combat numbers: those on you in every fight, those on your target only when you
+  fight alone)
 - against which kind of enemy (its level and the game's number for that creature), in which stance or form and with
   which weapons
 
-Only totals, sent at your next login or level-up. Nothing is counted in a group, a dungeon or a raid, or in a fight
-with another player in it.
+Only totals, sent at your next login or level-up. Nothing is counted in a battleground or an arena, or in a fight with
+another player you can attack.
 
 It all goes to the Guild Master's addon over the guild's addon channel, a little at a time. **Never chat, whispers or
 where you are.** Names never appear on the website, only numbers combined from many characters.

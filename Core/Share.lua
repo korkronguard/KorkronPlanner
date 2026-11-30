@@ -10,10 +10,11 @@ local RESEND_AFTER = 300
 Share.RESEND_AFTER = RESEND_AFTER
 
 local NOTICE = "shares your character's level, stats, gear and talents (and your pet's or demon's stats) with the "
-  .. "Kor'kron Guard's planner, along with totals of the fights you fight alone (how long, your damage by ability, hits "
-  .. "and misses), and checks the planner's talent and spell numbers against the game, so its numbers match the game "
-  .. "(never chat, whispers or where you are; names never appear on the website). Type /kp share off to stop."
-local NOTICE_VERSION = 4
+  .. "Kor'kron Guard's planner, along with totals of your fights, alone, in groups, dungeons and raids (how long, your "
+  .. "own damage, healing and shields by ability, the damage you take, your mana, hits and misses), and checks the "
+  .. "planner's talent and spell numbers against the game, so its numbers match the game (never chat, whispers or where "
+  .. "you are; names never appear on the website). Type /kp share off to stop."
+local NOTICE_VERSION = 5
 
 local lastAsked
 local sentAt = setmetatable({}, { __mode = "k" })
