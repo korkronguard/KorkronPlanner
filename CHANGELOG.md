@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.33.1
+
+- **Stamina gives 15 health a point now.** Blizzard's hotfix of December 1 raised it from 10 for every point above your
+  first 20. The Formulas tab's health, what +1 Stamina does, and a tank's "Staying alive" on the Stats tab all count it,
+  so Stamina is worth more to a tank than before.
+- Dungeon bosses at 60 hit 10% harder since the same hotfix, and a tank's effective health counts it.
+- The planner's data has the hotfixes of November 25 and December 1 (Balance Druid's new talents, the stronger drinks
+  and potions) and the guild's newest stats. By the latest measurement a Warrior gets a little less crit from Agility at
+  60. Some leveling builds take their points in a slightly different order (a Protection Warrior now takes Improved
+  Bloodrage first).
+
 ## 0.33.0
 
 - **Your fights now help check the planner's healing and mana too, not just its damage.** With sharing on, the addon has

@@ -3591,6 +3591,7 @@ KP.Items = {
   [11475] = { "back", 0, c = { 1, 2, 3, 4, 5, 7, 8, 9, 11 }, a = 5 },
   [11502] = { "shoulder", 0, c = { 1, 2, 3, 4, 7, 11 }, a = 93, s = { strength = 10, spirit = 9 } },
   [11522] = { "heldInOffHand", 0, c = { 1, 2, 3, 4, 5, 7, 8, 9, 11 }, fx = true },
+  [11603] = { "mainHand", 46, c = { 1, 3, 4, 7, 11 }, w = { 33, 62, 1.4, 13 }, fx = true },
   [11604] = { "chest", 54, c = { 1, 2 }, a = 617, s = { stamina = 12, bonusArmor = 200 } },
   [11605] = { "shoulder", 53, c = { 1, 2 }, a = 414, s = { stamina = 10, bonusArmor = 100 } },
   [11606] = { "chest", 51, c = { 1, 2, 3, 7 }, a = 303, s = { stamina = 13, bonusArmor = 130 } },
