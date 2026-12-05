@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.33.2
+
+- **Bear tanks are judged by armor and health first.** A Bear's mitigation is its armor (in Dire Bear Form every point of
+  armor on your gear counts 4.6 times) and its health, so tooltips, bag arrows, the Gear tab's lists and the Stats tab now
+  count a Bear's dodge at half. On a level 60 Bear, about 5 points of armor on your gear are worth 1 Stamina.
+- **A Druid's Agility gives dodge**: 1% for about every 18 Agility at 60 (less at lower levels), as the guild's Druids
+  show. It used to give none, so Agility looked like it did little for a Bear.
+- **Druids, Mages, Priests and Warlocks can't parry**, so parry on gear no longer counts for them.
+- **A Warrior's crit and dodge from Agility are measured more exactly.** The Defense and dodge on your gear add dodge of
+  their own, and from about level 45 the planner was crediting that to Agility. A Warrior now gets a little less crit from
+  Agility (about 1% less damage at 60), and a few Arms and Fury gear picks moved. Protection's lists at 60 are the same.
+- **The game data of December 5**, with Blizzard's class tuning of December 4: Rogues, Shadow Priests, Holy Paladins and
+  Elemental Shamans do more, Hunters less, Protection Paladins a little less. No build's talents change; some take their
+  points in another order (a Discipline Priest leveling takes Shadow Weaving at 40, not 42). Nothing changed for Warriors.
+  Subtlety's Slice and Dice is now "Not worth it yet" on the Priority tab, as Assassination's: with Eviscerate's new damage
+  the two come out even.
+
 ## 0.33.1
 
 - **Stamina gives 15 health a point now.** Blizzard's hotfix of December 1 raised it from 10 for every point above your

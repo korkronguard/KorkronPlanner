@@ -218,7 +218,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -241,7 +241,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -265,7 +265,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -686,7 +686,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 100% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -749,7 +749,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -772,7 +772,7 @@ KP.Priority = {
         } },
         { title = "Rage", note = "Where your rage comes from besides getting hit.", items = {
           { name = "Enrage", tag = "On cooldown", text = "Rage now and over 10 sec, but lowers your armor for the duration (game data).", icon = 132126 },
-          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
+          { name = "Natural Reaction", tag = "Talent", text = "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.", icon = 132091 },
           { name = "Blood Frenzy", tag = "Talent", text = "Gives you a 50% chance to gain an additional 5 Rage any time you get a critical strike while in Bear Form or Dire Bear Form.", icon = 132152 },
         } },
         { title = "When things go wrong", note = "", items = {
@@ -801,16 +801,6 @@ KP.Priority = {
           { name = "Starfire", tag = "Filler", text = "The most damage per second of casting.", icon = 135753 },
           { name = "Wrath", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136006 },
           { name = "Moonfire", tag = "Mana to spare", text = "More damage per second of casting than Starfire, but less per mana: cast it when your mana can spare it.", icon = 136096 },
-        } },
-      } },
-      { level = 25, title = "Balance Druid", sections = {
-        { title = "Before the fight", note = "", items = {
-          { name = "Mark of the Wild", tag = "Keep up", text = "Armor, stats and resistances for you and your group.", icon = 136078 },
-        } },
-        { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Wrath", tag = "Filler", text = "The most damage per mana: Starfire hits harder but runs you out of mana over a fight.", icon = 136006 },
-          { name = "Moonfire", tag = "Mana to spare", text = "More damage per second of casting than Wrath, but less per mana: cast it when your mana can spare it.", icon = 136096 },
-          { name = "Starfire", tag = "Mana to spare", text = "More damage per second of casting than Wrath, but less per mana: cast it when your mana can spare it.", icon = 135753 },
         } },
       } },
       { level = 30, title = "Balance Druid", sections = {
@@ -1324,8 +1314,8 @@ KP.Priority = {
         { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
           { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
           { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
           { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
+          { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
         } },
@@ -1363,30 +1353,6 @@ KP.Priority = {
         } },
       } },
       { level = 55, title = "Marksmanship Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Trueshot Aura", tag = "Keep up", text = "Group ranged attack power; lasts 30 min.", icon = 132329 },
-          { name = "No pet (Lone Wolf)", tag = "Talent", text = "Leave your pet dismissed: Lone Wolf gives +20% damage only without an active pet." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant. Improved Arcane Shot: 1.5 sec shorter cooldown.", icon = 132218 },
-          { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 60, title = "Marksmanship Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
           { name = "Trueshot Aura", tag = "Keep up", text = "Group ranged attack power; lasts 30 min.", icon = 132329 },
@@ -1515,106 +1481,6 @@ KP.Priority = {
         } },
       } },
       { level = 40, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 45, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 50, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 55, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 60, title = "Beast Mastery Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
           { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
@@ -1933,81 +1799,6 @@ KP.Priority = {
           { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
         } },
       } },
-      { level = 45, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 50, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 55, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data). Improved Arcane Shot: 0.3 sec shorter cooldown.", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
       { level = 60, title = "Beast Mastery Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
@@ -2016,9 +1807,9 @@ KP.Priority = {
         } },
         { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
           { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
+          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
           { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data). Improved Arcane Shot: 1.5 sec shorter cooldown.", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
         } },
@@ -2149,30 +1940,6 @@ KP.Priority = {
           { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
         } },
       } },
-      { level = 45, title = "Marksmanship Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Trueshot Aura", tag = "Keep up", text = "Group ranged attack power; lasts 30 min.", icon = 132329 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
-          { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
       { level = 50, title = "Marksmanship Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
@@ -2207,8 +1974,8 @@ KP.Priority = {
         { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
           { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
           { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant. Improved Arcane Shot: 1.5 sec shorter cooldown.", icon = 132218 },
           { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
+          { name = "Arcane Shot", tag = "On cooldown", text = "Instant. Improved Arcane Shot: 1.5 sec shorter cooldown.", icon = 132218 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
         } },
@@ -2230,8 +1997,8 @@ KP.Priority = {
         } },
         { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
           { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
+          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Arcane Shot", tag = "On cooldown", text = "Instant. Improved Arcane Shot: 1.5 sec shorter cooldown.", icon = 132218 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
@@ -2481,30 +2248,6 @@ KP.Priority = {
           { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
         } },
       } },
-      { level = 45, title = "Marksmanship Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Trueshot Aura", tag = "Keep up", text = "Group ranged attack power; lasts 30 min.", icon = 132329 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
-          { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
       { level = 50, title = "Marksmanship Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
@@ -2517,30 +2260,6 @@ KP.Priority = {
           { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
           { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 55, title = "Marksmanship Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Trueshot Aura", tag = "Keep up", text = "Group ranged attack power; lasts 30 min.", icon = 132329 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Instant.", icon = 132218 },
-          { name = "Sniper Shot", tag = "On cooldown", text = "Long-range hit; also gives your next 3 shots +10 yards range.", icon = 1412205 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
         } },
@@ -2706,56 +2425,6 @@ KP.Priority = {
           { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
         } },
       } },
-      { level = 45, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
-      { level = 50, title = "Beast Mastery Hunter, ranged", sections = {
-        { title = "Before the pull", note = "", items = {
-          { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
-          { name = "Call Pet", tag = "Pet out", text = "Send the pet in first. Focused Fire: +2% damage for you and the pet while it's out." },
-          { name = "Hunter's Mark", tag = "Keep up", text = "On the boss for the whole fight.", icon = 132212 },
-        } },
-        { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
-          { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
-          { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
-          { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
-          { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Rapid Fire", tag = "Cooldown", text = "On cooldown.", icon = 132208 },
-          { name = "Bestial Wrath", tag = "Cooldown", text = "On cooldown: +50% pet damage for 18 sec.", icon = 132127 },
-          { name = "Intimidation", tag = "Cooldown", text = "Pet stun with a guaranteed crit; also useful threat for the pet.", icon = 132111 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Multi-Shot", tag = "On cooldown", text = "Instead of Aimed Shot when 3+ enemies stand together.", icon = 132330 },
-          { name = "Volley", tag = "Channel", text = "Big packs only (mana heavy).", icon = 132222 },
-          { name = "Explosive Trap", tag = "Before the pull", text = "Drop it where the pack will stand.", icon = 135826 },
-        } },
-      } },
       { level = 55, title = "Beast Mastery Hunter, ranged", sections = {
         { title = "Before the pull", note = "", items = {
           { name = "Aspect of the Hawk", tag = "Keep up", text = "Your ranged aspect.", icon = 136076 },
@@ -2764,9 +2433,9 @@ KP.Priority = {
         } },
         { title = "Shot priority", note = "Keep Auto Shot going and fit these in without delaying it. Your mana runs out before your cooldowns do, so the most damage per mana goes first.", items = {
           { name = "Serpent Sting", tag = "Keep up", text = "Keep it on the target.", icon = 132204 },
+          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Summon Hawk", tag = "On cooldown", text = "Shares its cooldown with Arcane Shot. Your Unleashed Fury and Ferocity make hawks stronger, so favour the hawk (2 at a time).", icon = 132158 },
           { name = "Arcane Shot", tag = "On cooldown", text = "Shares its cooldown with Summon Hawk: use it while 2 hawks are already out (only 2 can be, game data).", icon = 132218 },
-          { name = "Aimed Shot", tag = "On cooldown", text = "Shares its cooldown with Multi-Shot: Aimed Shot hits harder for you. It has a cast time: start it right after an Auto Shot.", icon = 135130 },
           { name = "Immolation Trap", tag = "Optional", text = "Usable in combat in Forever: worth it when the boss is tanked close enough to reach its feet.", icon = 135813 },
           { name = "Auto Shot", tag = "Always", text = "Never let it stop; don't move or cast through it.", icon = 132369 },
         } },
@@ -3308,7 +2977,7 @@ KP.Priority = {
           { name = "Pyroblast", tag = "At 3 Heating Up", text = "Your Fire crits and every Fire Blast build Heating Up: cast Pyroblast at full stacks, before they run out.", icon = 135808 },
           { name = "Fire Blast", tag = "On cooldown", text = "Every Fire Blast adds a Heating Up stack for your next Pyroblast.", icon = 135807 },
           { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135471 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 28% of the fight (it costs nothing).", icon = 135471 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Combustion", tag = "Cooldown", text = "On cooldown.", icon = 135824 },
@@ -3864,7 +3533,7 @@ KP.Priority = {
           { name = "Ice Lance", tag = "With Fingers of Frost", text = "Fingers of Frost makes your next spells act as if the target were Frozen: spend one on Ice Lance. Also when Frostbite freezes the target.", icon = 135844 },
           { name = "Cone of Cold", tag = "At 5 Winter's Chill", text = "Frostbolt stacks Winter's Chill on the target for your next Cone of Cold: cast it at full stacks (a short cone in front of you, so stay close enough).", icon = 135852 },
           { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135654 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 28% of the fight (it costs nothing).", icon = 135654 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Cold Snap", tag = "Cooldown", text = "Finishes your other Frost cooldowns (Ice Barrier, Ice Lance, Cone of Cold...).", icon = 135865 },
@@ -4048,7 +3717,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 19% of the fight (it costs nothing).", icon = 135471 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 20% of the fight (it costs nothing).", icon = 135471 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -4573,7 +4242,7 @@ KP.Priority = {
           { name = "Ice Lance", tag = "With Fingers of Frost", text = "Fingers of Frost makes your next spells act as if the target were Frozen: spend one on Ice Lance. Also when Frostbite freezes the target.", icon = 135844 },
           { name = "Cone of Cold", tag = "At 5 Winter's Chill", text = "Frostbolt stacks Winter's Chill on the target for your next Cone of Cold: cast it at full stacks (a short cone in front of you, so stay close enough).", icon = 135852 },
           { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135654 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 28% of the fight (it costs nothing).", icon = 135654 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Cold Snap", tag = "Cooldown", text = "Finishes your other Frost cooldowns (Ice Barrier, Ice Lance, Cone of Cold...).", icon = 135865 },
@@ -5405,7 +5074,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
         } },
@@ -5422,7 +5091,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5440,7 +5109,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5792,7 +5461,7 @@ KP.Priority = {
           { name = "Flash of Light", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5807,7 +5476,7 @@ KP.Priority = {
           { name = "Flash of Light", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5947,7 +5616,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
         } },
@@ -5964,7 +5633,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5982,7 +5651,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 307 to 333 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -6743,13 +6412,11 @@ KP.Priority = {
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
           { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
-          { name = "Holy Fire", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135972 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
-          { name = "Smite", tag = "Filler", text = "The most damage per second of casting.", icon = 135924 },
-          { name = "Mind Flay", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136208 },
-          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Smite, but less per mana: cast it when your mana can spare it.", icon = 252997 },
+          { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
       { level = 30, title = "Shadow Priest", sections = {
@@ -6758,12 +6425,10 @@ KP.Priority = {
           { name = "Inner Fire", tag = "Keep up", text = "Armor for you; each hit you take uses up one of its charges.", icon = 135926 },
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
-        { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
-        } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
           { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Shadow Word: Pain", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136207 },
+          { name = "Mind Blast", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136224 },
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
@@ -6774,7 +6439,7 @@ KP.Priority = {
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 12 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
@@ -6800,6 +6465,23 @@ KP.Priority = {
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
+      { level = 45, title = "Shadow Priest", sections = {
+        { title = "Buffs and protection", note = "", items = {
+          { name = "Shadowform", tag = "Always", text = "Stay in it (you can't cast healing spells in it).", icon = 136200 },
+          { name = "Vampiric Embrace", tag = "Keep up", text = "On your target: heals you and your party for part of your Shadow damage to it.", icon = 136230 },
+          { name = "Inner Fire", tag = "Keep up", text = "Armor for you; each hit you take uses up one of its charges.", icon = 135926 },
+          { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
+        } },
+        { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 12 sec a mob): one cast early in the fight.", icon = 136207 },
+        } },
+        { title = "Spell priority", note = "Press the first one that's ready.", items = {
+          { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
+          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
+          { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
+        } },
+      } },
       { level = 50, title = "Shadow Priest", sections = {
         { title = "Buffs and protection", note = "", items = {
           { name = "Shadowform", tag = "Always", text = "Stay in it (you can't cast healing spells in it).", icon = 136200 },
@@ -6808,7 +6490,7 @@ KP.Priority = {
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 11 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 10 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
@@ -6825,7 +6507,7 @@ KP.Priority = {
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 10 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 9 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
@@ -7098,18 +6780,18 @@ KP.Priority = {
           { name = "Holy Fire", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 135972 },
         } },
       } },
-      { level = 40, title = "Discipline Priest, dealing damage", sections = {
+      { level = 40, title = "Shadow Priest", sections = {
         { title = "Buffs and protection", note = "", items = {
           { name = "Inner Fire", tag = "Keep up", text = "Armor for you; each hit you take uses up one of its charges.", icon = 135926 },
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 15 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
-          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
           { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Mind Blast", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136224 },
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
@@ -7119,7 +6801,7 @@ KP.Priority = {
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 14 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
@@ -7219,13 +6901,12 @@ KP.Priority = {
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
           { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
-          { name = "Holy Fire", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135972 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
-          { name = "Smite", tag = "Filler", text = "The most damage per second of casting.", icon = 135924 },
-          { name = "Mind Flay", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136208 },
-          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Smite, but less per mana: cast it when your mana can spare it.", icon = 252997 },
+          { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Mind Blast", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136224 },
+          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
+          { name = "Holy Fire", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 135972 },
         } },
       } },
       { level = 30, title = "Shadow Priest", sections = {
@@ -7234,12 +6915,10 @@ KP.Priority = {
           { name = "Inner Fire", tag = "Keep up", text = "Armor for you; each hit you take uses up one of its charges.", icon = 135926 },
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
-        { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
-        } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
           { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Shadow Word: Pain", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136207 },
+          { name = "Mind Blast", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 136224 },
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
@@ -7250,7 +6929,7 @@ KP.Priority = {
           { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
-          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 13 sec a mob): one cast early in the fight.", icon = 136207 },
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 12 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
@@ -7276,7 +6955,7 @@ KP.Priority = {
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
-      { level = 50, title = "Shadow Priest", sections = {
+      { level = 45, title = "Shadow Priest", sections = {
         { title = "Buffs and protection", note = "", items = {
           { name = "Shadowform", tag = "Always", text = "Stay in it (you can't cast healing spells in it).", icon = 136200 },
           { name = "Vampiric Embrace", tag = "Keep up", text = "On your target: heals you and your party for part of your Shadow damage to it.", icon = 136230 },
@@ -7293,7 +6972,7 @@ KP.Priority = {
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },
-      { level = 60, title = "Shadow Priest", sections = {
+      { level = 50, title = "Shadow Priest", sections = {
         { title = "Buffs and protection", note = "", items = {
           { name = "Shadowform", tag = "Always", text = "Stay in it (you can't cast healing spells in it).", icon = 136200 },
           { name = "Vampiric Embrace", tag = "Keep up", text = "On your target: heals you and your party for part of your Shadow damage to it.", icon = 136230 },
@@ -7302,6 +6981,23 @@ KP.Priority = {
         } },
         { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
           { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 10 sec a mob): one cast early in the fight.", icon = 136207 },
+        } },
+        { title = "Spell priority", note = "Press the first one that's ready.", items = {
+          { name = "Shadow Word: Death", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136149 },
+          { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
+          { name = "Mind Flay", tag = "Filler", text = "The most damage per second of casting.", icon = 136208 },
+          { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Mind Flay, but less per mana: cast it when your mana can spare it.", icon = 252997 },
+        } },
+      } },
+      { level = 60, title = "Shadow Priest", sections = {
+        { title = "Buffs and protection", note = "", items = {
+          { name = "Shadowform", tag = "Always", text = "Stay in it (you can't cast healing spells in it).", icon = 136200 },
+          { name = "Vampiric Embrace", tag = "Keep up", text = "On your target: heals you and your party for part of your Shadow damage to it.", icon = 136230 },
+          { name = "Inner Fire", tag = "Keep up", text = "Armor for you; each hit you take uses up one of its charges.", icon = 135926 },
+          { name = "Power Word: Shield", tag = "Before you're hit", text = "Solo: shield yourself before the mob reaches you, then keep casting.", icon = 135940 },
+        } },
+        { title = "Keep up", note = "Damage over time worth keeping on the target.", items = {
+          { name = "Shadow Word: Pain", tag = "Once per mob", text = "Its burn outlasts the fight (about 11 sec a mob): one cast early in the fight.", icon = 136207 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
@@ -7716,7 +7412,7 @@ KP.Priority = {
           { name = "Garrote", tag = "Opener", text = "A bleed from behind.", icon = 132297 },
         } },
         { title = "Keep up", note = "", items = {
-          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 5 combo points: the best length for your current numbers.", icon = 132306 },
+          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 1 combo point: the best length for your current numbers.", icon = 132306 },
           { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
@@ -7911,6 +7607,32 @@ KP.Priority = {
           { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
         } },
       } },
+      { level = 35, title = "Assassination Rogue", sections = {
+        { title = "Opener", note = "From Stealth.", items = {
+          { name = "Ambush", tag = "Opener", text = "From behind, with a dagger.", icon = 132282 },
+          { name = "Cheap Shot", tag = "Opener", text = "A stun and 2 combo points (good when you can't get behind).", icon = 132092 },
+          { name = "Garrote", tag = "Opener", text = "A bleed from behind.", icon = 132297 },
+        } },
+        { title = "Keep up", note = "", items = {
+          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 1 combo point: the best length for your current numbers.", icon = 132306 },
+          { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
+          { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
+        } },
+        { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
+          { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point; Venom then boosts your poisons for 6 sec.", icon = 132323 },
+          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
+        } },
+        { title = "Finisher", note = "At 5 combo points.", items = {
+          { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
+        } },
+        { title = "Cooldowns", note = "", items = {
+          { name = "Vanish", tag = "Situational", text = "Drops threat, and lets you Ambush again.", icon = 132331 },
+        } },
+        { title = "Threat", note = "", items = {
+          { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
+        } },
+      } },
       { level = 40, title = "Assassination Rogue", sections = {
         { title = "Opener", note = "From Stealth.", items = {
           { name = "Ambush", tag = "Opener", text = "From behind, with a dagger.", icon = 132282 },
@@ -8007,8 +7729,8 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point; Venom then boosts your poisons for 6 sec.", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Mutilate", tag = "Builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Mutilate", tag = "Your main builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -8167,9 +7889,9 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -8197,10 +7919,10 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -8228,10 +7950,10 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
+          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -8253,16 +7975,47 @@ KP.Priority = {
           { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
         } },
         { title = "Keep up", note = "", items = {
+          { name = "Slice and Dice", tag = "Not worth it yet", text = "With your gear your white hits are too small for it to pay off: put the points into Eviscerate instead. It wins once you have more attack power or buffs.", icon = 132306 },
+          { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
+          { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
+        } },
+        { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
+          { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
+          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
+        } },
+        { title = "Finisher", note = "At 5 combo points.", items = {
+          { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
+        } },
+        { title = "Cooldowns", note = "", items = {
+          { name = "Preparation", tag = "Cooldown", text = "Resets your other cooldowns: use it after the first round of them.", icon = 136121 },
+          { name = "Death Mark", tag = "Finisher, every 10 sec", text = "Marks the target: for 6 sec it stores a share of your damage (60% at 5 points, bleeds twice as much), then deals it, up to a cap set by your attack power and crit.", icon = 132094 },
+          { name = "Vanish", tag = "Situational", text = "Drops threat, and lets you Ambush again.", icon = 132331 },
+        } },
+        { title = "Threat", note = "", items = {
+          { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
+        } },
+      } },
+      { level = 55, title = "Subtlety Rogue", sections = {
+        { title = "Opener", note = "From Stealth.", items = {
+          { name = "Premeditation", tag = "Before you open", text = "Two free combo points.", icon = 136183 },
+          { name = "Ambush", tag = "Opener", text = "From behind, with a dagger. Initiative adds an extra combo point.", icon = 132282 },
+          { name = "Cheap Shot", tag = "Opener", text = "A stun and 2 combo points (good when you can't get behind).", icon = 132092 },
+          { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
+        } },
+        { title = "Keep up", note = "", items = {
           { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 1 combo point: the best length for your current numbers.", icon = 132306 },
           { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
           { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -8284,7 +8037,7 @@ KP.Priority = {
           { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
         } },
         { title = "Keep up", note = "", items = {
-          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 5 combo points: the best length for your current numbers.", icon = 132306 },
+          { name = "Slice and Dice", tag = "Not worth it yet", text = "With your gear your white hits are too small for it to pay off: put the points into Eviscerate instead. It wins once you have more attack power or buffs.", icon = 132306 },
           { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
@@ -8405,31 +8158,6 @@ KP.Priority = {
         } },
         { title = "Keep up", note = "", items = {
           { name = "Slice and Dice", tag = "Not worth it yet", text = "With your gear your white hits are too small for it to pay off: put the points into Eviscerate instead. It wins once you have more attack power or buffs.", icon = 132306 },
-          { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
-        } },
-        { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
-          { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point.", icon = 132323 },
-          { name = "Sinister Strike", tag = "Your main builder", text = "Works with any weapon, from any side.", icon = 136189 },
-        } },
-        { title = "Finisher", note = "At 5 combo points.", items = {
-          { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Adrenaline Rush", tag = "Cooldown", text = "Double energy for 15 sec: line it up with Slice and Dice up.", icon = 136206 },
-          { name = "Blade Flurry", tag = "Cooldown", text = "+20% attack speed and a second target for 15 sec.", icon = 132350 },
-          { name = "Vanish", tag = "Situational", text = "Drops threat.", icon = 132331 },
-        } },
-        { title = "Threat", note = "", items = {
-          { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
-        } },
-      } },
-      { level = 45, title = "Combat Rogue", sections = {
-        { title = "Opener", note = "From Stealth.", items = {
-          { name = "Cheap Shot", tag = "Opener", text = "A stun and 2 combo points (good when you can't get behind).", icon = 132092 },
-          { name = "Garrote", tag = "Opener", text = "A bleed from behind.", icon = 132297 },
-        } },
-        { title = "Keep up", note = "", items = {
-          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 5 combo points: the best length for your current numbers.", icon = 132306 },
           { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
@@ -8698,8 +8426,8 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point; Venom then boosts your poisons for 6 sec.", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Mutilate", tag = "Builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Mutilate", tag = "Your main builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -8726,8 +8454,8 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point; Venom then boosts your poisons for 6 sec.", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Mutilate", tag = "Builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Mutilate", tag = "Your main builder", text = "Needs daggers in both hands; 2 combo points.", icon = 236270 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -8859,9 +8587,9 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -8889,10 +8617,10 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -8920,10 +8648,10 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
+          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -8951,40 +8679,9 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
-          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
-        } },
-        { title = "Finisher", note = "At 5 combo points.", items = {
-          { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Preparation", tag = "Cooldown", text = "Resets your other cooldowns: use it after the first round of them.", icon = 136121 },
-          { name = "Death Mark", tag = "Finisher, every 10 sec", text = "Marks the target: for 6 sec it stores a share of your damage (60% at 5 points, bleeds twice as much), then deals it, up to a cap set by your attack power and crit.", icon = 132094 },
-          { name = "Vanish", tag = "Situational", text = "Drops threat, and lets you Ambush again.", icon = 132331 },
-        } },
-        { title = "Threat", note = "", items = {
-          { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
-        } },
-      } },
-      { level = 55, title = "Subtlety Rogue", sections = {
-        { title = "Opener", note = "From Stealth.", items = {
-          { name = "Premeditation", tag = "Before you open", text = "Two free combo points.", icon = 136183 },
-          { name = "Ambush", tag = "Opener", text = "From behind, with a dagger. Initiative adds an extra combo point.", icon = 132282 },
-          { name = "Cheap Shot", tag = "Opener", text = "A stun and 2 combo points (good when you can't get behind).", icon = 132092 },
-          { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
-        } },
-        { title = "Keep up", note = "", items = {
-          { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 1 combo point: the best length for your current numbers.", icon = 132306 },
-          { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
-          { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
-        } },
-        { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
-          { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -9014,8 +8711,8 @@ KP.Priority = {
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
           { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
           { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -9522,10 +9219,10 @@ KP.Priority = {
         } },
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
-          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Your main builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Backstab", tag = "Builder", text = "From behind, with a dagger.", icon = 132090 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -9554,8 +9251,8 @@ KP.Priority = {
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
           { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
-          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
           { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
@@ -9578,6 +9275,37 @@ KP.Priority = {
           { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
         } },
         { title = "Keep up", note = "", items = {
+          { name = "Slice and Dice", tag = "Not worth it yet", text = "With your gear your white hits are too small for it to pay off: put the points into Eviscerate instead. It wins once you have more attack power or buffs.", icon = 132306 },
+          { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
+          { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
+        } },
+        { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
+          { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
+          { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
+          { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
+          { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
+        } },
+        { title = "Finisher", note = "At 5 combo points.", items = {
+          { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
+        } },
+        { title = "Cooldowns", note = "", items = {
+          { name = "Preparation", tag = "Cooldown", text = "Resets your other cooldowns: use it after the first round of them.", icon = 136121 },
+          { name = "Death Mark", tag = "Finisher, every 10 sec", text = "Marks the target: for 6 sec it stores a share of your damage (60% at 5 points, bleeds twice as much), then deals it, up to a cap set by your attack power and crit.", icon = 132094 },
+          { name = "Vanish", tag = "Situational", text = "Drops threat, and lets you Ambush again.", icon = 132331 },
+        } },
+        { title = "Threat", note = "", items = {
+          { name = "Feint", tag = "When threat is high", text = "Lowers your threat without breaking your rotation.", icon = 132294 },
+        } },
+      } },
+      { level = 55, title = "Subtlety Rogue", sections = {
+        { title = "Opener", note = "From Stealth.", items = {
+          { name = "Premeditation", tag = "Before you open", text = "Two free combo points.", icon = 136183 },
+          { name = "Ambush", tag = "Opener", text = "From behind, with a dagger. Initiative adds an extra combo point.", icon = 132282 },
+          { name = "Cheap Shot", tag = "Opener", text = "A stun and 2 combo points (good when you can't get behind).", icon = 132092 },
+          { name = "Garrote", tag = "Opener", text = "A bleed from behind (Dirty Deeds: from any side, cheaper).", icon = 132297 },
+        } },
+        { title = "Keep up", note = "", items = {
           { name = "Slice and Dice", tag = "Keep up", text = "Refresh it at 5 combo points: the best length for your current numbers.", icon = 132306 },
           { name = "Expose Armor", tag = "If no Warrior sunders", text = "5 points on the boss when no Warrior keeps Sunder Armor up.", icon = 132354 },
           { name = "Rupture", tag = "Keep up", text = "Your talents favour it: keep the bleed going.", icon = 132302 },
@@ -9585,9 +9313,9 @@ KP.Priority = {
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
           { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -9616,9 +9344,9 @@ KP.Priority = {
         { title = "Combo point builders", note = "Use the best one you can (order = damage per energy with your gear).", items = {
           { name = "Shank", tag = "On cooldown", text = "An off-hand stab that gives back more energy than it costs and a combo point (two with Boot Knife).", icon = 132323 },
           { name = "Backstab", tag = "Your main builder", text = "From behind, with a dagger.", icon = 132090 },
+          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
           { name = "Sinister Strike", tag = "Builder", text = "Works with any weapon, from any side.", icon = 136189 },
           { name = "Ghostly Strike", tag = "On cooldown", text = "On cooldown when you have the energy (also +15% dodge).", icon = 136136 },
-          { name = "Hemorrhage", tag = "Builder", text = "Also makes your Rupture hit harder.", icon = 136168 },
         } },
         { title = "Finisher", note = "At 5 combo points.", items = {
           { name = "Eviscerate", tag = "At 5 points", text = "Your damage finisher.", icon = 132292 },
@@ -9778,7 +9506,7 @@ KP.Priority = {
           { name = "Fire Nova", tag = "Packs", text = "Hits the enemies near your Fire totem: drop one first.", icon = 135824 },
         } },
       } },
-      { level = 55, title = "Enhancement Shaman", sections = {
+      { level = 50, title = "Enhancement Shaman", sections = {
         { title = "Keep up", note = "", items = {
           { name = "Windfury Weapon", tag = "Keep up", text = "Your main-hand imbue: chances of extra attacks on every hit.", icon = 136018 },
           { name = "Strength of Earth Totem", tag = "Totem", text = "Strength for your melee group.", icon = 136023 },

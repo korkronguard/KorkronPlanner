@@ -145,7 +145,7 @@ function Sheet.Work(expr, inputs)
     fn = assert(loadstring("return " .. expr))
     compiled[expr] = fn
   end
-  setfenv(fn, setmetatable({ min = math.min, max = math.max }, { __index = inputs }))
+  setfenv(fn, setmetatable({ min = math.min, max = math.max, sqrt = math.sqrt }, { __index = inputs }))
   return fn()
 end
 
