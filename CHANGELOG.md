@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.33.3
+
+- **Tooltips and bag arrows know "Unique-Equipped".** An item the game won't let you wear beside one you have on is now
+  compared with that one. With Don Julio's Band on, Don Rodrigo's Band (both "Band of Don", one worn) is weighed against
+  Don Julio's, not your other ring; the same for the Bronze Dragonflight signets, The Watchers' signets, the PvP trinkets
+  and a second copy of any unique ring or trinket. Crafted set pieces are all "Artisan's Tier" (one worn), so putting on
+  an Artisan's legs counts taking off the Artisan's gloves you wear. The tooltip says "vs. your ... (Unique-Equipped)".
+
 ## 0.33.2
 
 - **Bear tanks are judged by armor and health first.** A Bear's mitigation is its armor (in Dire Bear Form every point of

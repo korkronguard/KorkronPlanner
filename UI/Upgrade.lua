@@ -221,11 +221,38 @@ local function UseOf(id)
   return id and KP.Items[id] and KP.Items[id].u or {}
 end
 
-local function WornItem(inv, W)
-  local id, link = Worn(inv)
-  local parts = id and Parts(id, link, HAND[inv]) or {}
-  return { name = link and link:match("%[(.-)%]"), ids = id and { id } or {}, parts = parts, use = UseOf(id),
-    total = Total(W, parts) }
+local function WornItems(invs)
+  local names, ids, parts, use = {}, {}, {}, {}
+  for _, inv in ipairs(invs) do
+    local id, link = Worn(inv)
+    if link then table.insert(names, link:match("%[(.-)%]")) end
+    if id then
+      table.insert(ids, id)
+      parts, use = Combine(parts, Parts(id, link, HAND[inv]), 1), Combine(use, UseOf(id), 1)
+    end
+  end
+  return { name = #names > 0 and table.concat(names, " and ") or nil, ids = ids, parts = parts, use = use }
+end
+
+local function OneOnly(id, otherID)
+  local item, other = KP.Items[id], otherID and KP.Items[otherID]
+  if not (item and other) then return false end
+  return (item.limit ~= nil and item.limit == other.limit) or (item.unique == true and id == otherID)
+end
+
+local function InPlaceOf(id, inv)
+  local invs, unique = { inv }, false
+  if KP.Items[id].limit or KP.Items[id].unique then
+    for _, other in ipairs(WORN_SLOTS) do
+      if OneOnly(id, (Worn(other))) then
+        unique = true
+        if other ~= inv then table.insert(invs, other) end
+      end
+    end
+  end
+  local worn = WornItems(invs)
+  worn.unique = unique
+  return worn
 end
 
 local function Replaced(item, link, W, role, counts)
@@ -236,17 +263,14 @@ local function Replaced(item, link, W, role, counts)
   local mainID = Worn(16)
   local main = mainID and KP.Items[mainID]
   if slots[1] == 17 and main and main[1] == "twoHand" then return nil, "twoHand" end
-  if item[1] == "twoHand" then
-    local mh, oh = WornItem(16, W), WornItem(17, W)
-    local parts = Combine(mh.parts, oh.parts, 1)
-    local ids = { unpack(mh.ids) }
-    if oh.ids[1] then table.insert(ids, oh.ids[1]) end
-    return { name = mh.name and oh.name and (mh.name .. " and " .. oh.name) or mh.name or oh.name, ids = ids,
-      parts = parts, use = Combine(mh.use, oh.use, 1), total = Total(W, parts) }
+  if item[1] == "twoHand" then return WornItems({ 16, 17 }) end
+  local id = ItemID(link)
+  for _, inv in ipairs(slots) do
+    if OneOnly(id, (Worn(inv))) then return InPlaceOf(id, inv) end
   end
   local out, outKept
   for _, inv in ipairs(slots) do
-    local worn = WornItem(inv, W)
+    local worn = InPlaceOf(id, inv)
     local kept = Total(W, Combine(Combine(worn.parts, worn.use, 1), select(2, SetChange(counts, worn.ids)), -1))
     if not out or Better(outKept, kept, role) then out, outKept = worn, kept end
   end
@@ -287,7 +311,9 @@ local function OneHandSlot(id, link, W, mainWorn, role, counts)
   local offID = Worn(17)
   local off = offID and KP.Items[offID]
   if not (off and OFF_HAND_WEAPON[off[1]]) then return "mainHand", mainWorn end
-  local offWorn, item = WornItem(17, W), KP.Items[id]
+  local offWorn, item = InPlaceOf(id, 17), KP.Items[id]
+  if OneOnly(id, offID) then return "offHand", offWorn end
+  if OneOnly(id, (Worn(16))) then return "mainHand", mainWorn end
   local inMain = Judged(W, link, item, "mainHand", (Swap(id, link, "mainHand", mainWorn, counts)))
   local inOff = Judged(W, link, item, "offHand", (Swap(id, link, "offHand", offWorn, counts)))
   if Better(inOff, inMain, role) then return "offHand", offWorn end
@@ -460,7 +486,8 @@ function Upgrade.Lines(link)
   for _, line in ipairs(EffectLines(c)) do table.insert(lines, line) end
   for _, line in ipairs(RestLines(c, c.role)) do table.insert(lines, line) end
   if not c.worn then
-    table.insert(lines, { c.replaced.name and ("vs. your " .. c.replaced.name) or "Your slot is empty.", GREY })
+    local vs = c.replaced.name and ("vs. your " .. c.replaced.name .. (c.replaced.unique and " (Unique-Equipped)" or ""))
+    table.insert(lines, { vs or "Your slot is empty.", GREY })
   end
   if c.item.fx then table.insert(lines, { "Its special effect isn't counted.", GREY }) end
   local unknown = c.W.live and Uncounted(c.all, c.W)
