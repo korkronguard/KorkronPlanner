@@ -34,7 +34,8 @@ local SHARE = 0.05
 local CHUNK = { armor = 12, bonusArmor = 12 }
 local TWIN = { bonusArmor = "armor", spellDamage = "spellPower" }
 local CHANCE = { crit = "your crit chance is %s%%", hit = "with your talents that's %s%% more hit", dodge = "your dodge chance is %s%%",
-  parry = "your parry chance is %s%%", block = "your block chance is %s%%" }
+  parry = "your parry chance is %s%%", block = "your block chance is %s%%",
+  expertise = "your expertise is %s%%, that much less dodged and parried" }
 
 local function Text(parent, font, x, y, width, justify, oneLine)
   local fs = parent:CreateFontString(nil, "OVERLAY", font)

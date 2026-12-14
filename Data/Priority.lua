@@ -472,6 +472,25 @@ KP.Priority = {
           { name = "Tranquility", tag = "Group", text = "Regenerates all nearby party members within 20 yards for 285 every 2 sec for 10 sec.", icon = 136107 },
         } },
       } },
+      { level = 60, title = "Restoration Druid", sections = {
+        { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Regrowth", tag = "Main heal", text = "", icon = 136085 },
+          { name = "Rejuvenation", tag = "Heal", text = "", icon = 136081 },
+          { name = "Healing Touch", tag = "Heal", text = "", icon = 136041 },
+        } },
+        { title = "When someone is about to die", note = "", items = {
+          { name = "Swiftmend", tag = "Emergency", text = "Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect.", icon = 134914 },
+          { name = "Nature's Swiftness", tag = "Emergency", text = "When activated, your next Nature spell becomes an instant cast spell.", icon = 136076 },
+          { name = "Barkskin", tag = "Emergency", text = "Your skin becomes as tough as bark.", icon = 136097 },
+        } },
+        { title = "Mana", note = "", items = {
+          { name = "Innervate", tag = "Mana", text = "Increases the target's Mana regeneration by 400% and allows 100% of the target's Mana regeneration to continue while casting.", icon = 136048 },
+        } },
+        { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
+          { name = "Wild Growth", tag = "Group", text = "Heals the target and their party for 679 over 7 sec.", icon = 236153 },
+          { name = "Tranquility", tag = "Group", text = "Regenerates all nearby party members within 20 yards for 285 every 2 sec for 10 sec.", icon = 136107 },
+        } },
+      } },
     },
     ["balance-lvl"] = {
       { level = 10, title = "Balance Druid", sections = {
@@ -3058,13 +3077,13 @@ KP.Priority = {
         { title = "Keep up", note = "Stacks and burns worth keeping on the target.", items = {
           { name = "Scorch", tag = "Keep 5 stacks", text = "Build the stacks at the start, then one Scorch before they run out.", icon = 135827 },
           { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
+          { name = "Fireball", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135812 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Pyroblast", tag = "At 3 Heating Up", text = "Your Fire crits and every Fire Blast build Heating Up: cast Pyroblast at full stacks, before they run out.", icon = 135808 },
           { name = "Arcane Missiles", tag = "With Missile Barrage", text = "When Missile Barrage lights up, your next Arcane Missiles is free and twice as fast: use it.", icon = 136096 },
           { name = "Fire Blast", tag = "On cooldown", text = "Every Fire Blast adds a Heating Up stack for your next Pyroblast.", icon = 135807 },
-          { name = "Fireball", tag = "Filler", text = "The most damage per second of casting.", icon = 135812 },
-          { name = "Scorch", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 135827 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Combustion", tag = "Cooldown", text = "On cooldown.", icon = 135824 },
@@ -3236,12 +3255,12 @@ KP.Priority = {
           { name = "Mage Armor", tag = "Keep up", text = "For your mana. Ice Armor instead when you're the one being hit.", icon = 135991 },
         } },
         { title = "Keep up", note = "Stacks and burns worth keeping on the target.", items = {
-          { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
+          { name = "Arcane Blast", tag = "Skip", text = "Each one costs more than the last: the estimate does more with your mana without it.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Arcane Missiles", tag = "With Missile Barrage", text = "When Missile Barrage lights up, your next Arcane Missiles is free and twice as fast: use it.", icon = 136096 },
           { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 32% of the fight (it costs nothing).", icon = 135471 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 29% of the fight (it costs nothing).", icon = 135471 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Arcane Power", tag = "Cooldown", text = "On cooldown, together with your other cooldowns.", icon = 136048 },
@@ -6262,8 +6281,8 @@ KP.Priority = {
           { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
           { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
+          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -6281,9 +6300,9 @@ KP.Priority = {
           { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -6303,8 +6322,8 @@ KP.Priority = {
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
           { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
+          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -6324,8 +6343,8 @@ KP.Priority = {
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
           { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
+          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -7230,8 +7249,8 @@ KP.Priority = {
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
           { name = "Power Word: Shield", tag = "Cooldown", text = "", icon = 135940 },
+          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -7251,8 +7270,8 @@ KP.Priority = {
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
           { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
+          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
@@ -10559,10 +10578,12 @@ KP.Priority = {
           { name = "Bane of Agony", tag = "Keep up", text = "Your Bane: recast it as it runs out.", icon = 136139 },
           { name = "Corruption", tag = "Once per mob", text = "Its burn outlasts the fight (about 17 sec a mob): one cast early in the fight.", icon = 136118 },
           { name = "Immolate", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135817 },
+          { name = "Siphon Life", tag = "Once per mob", text = "Its burn outlasts the fight (about 17 sec a mob): one cast early in the fight.", icon = 136188 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per second of casting.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -10588,7 +10609,7 @@ KP.Priority = {
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
           { name = "Wrack", tag = "Filler", text = "The most damage per second of casting.", icon = 460687 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 1% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 2% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -10634,7 +10655,6 @@ KP.Priority = {
           { name = "Bane of Agony", tag = "Keep up", text = "Your Bane: recast it as it runs out.", icon = 136139 },
           { name = "Corruption", tag = "Once per mob", text = "Its burn outlasts the fight (about 15 sec a mob): one cast early in the fight.", icon = 136118 },
           { name = "Immolate", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135817 },
-          { name = "Siphon Life", tag = "Once per mob", text = "Its burn outlasts the fight (about 15 sec a mob): one cast early in the fight.", icon = 136188 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
@@ -10733,6 +10753,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per second of casting.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -11062,6 +11083,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per mana: Searing Pain hits harder but runs you out of mana over a fight.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -11300,7 +11322,6 @@ KP.Priority = {
           { name = "Bane of Agony", tag = "Keep up", text = "Your Bane: recast it as it runs out.", icon = 136139 },
           { name = "Corruption", tag = "Once per mob", text = "Its burn outlasts the fight (about 17 sec a mob): one cast early in the fight.", icon = 136118 },
           { name = "Immolate", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135817 },
-          { name = "Siphon Life", tag = "Once per mob", text = "Its burn outlasts the fight (about 17 sec a mob): one cast early in the fight.", icon = 136188 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
@@ -11324,6 +11345,7 @@ KP.Priority = {
           { name = "Bane of Agony", tag = "Keep up", text = "Your Bane: recast it as it runs out.", icon = 136139 },
           { name = "Corruption", tag = "Once per mob", text = "Its burn outlasts the fight (about 15 sec a mob): one cast early in the fight.", icon = 136118 },
           { name = "Immolate", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135817 },
+          { name = "Siphon Life", tag = "Once per mob", text = "Its burn outlasts the fight (about 15 sec a mob): one cast early in the fight.", icon = 136188 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
@@ -11488,6 +11510,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per mana: Searing Pain hits harder but runs you out of mana over a fight.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -11641,6 +11664,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per second of casting.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -11820,7 +11844,6 @@ KP.Priority = {
           { name = "Conflagrate", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 135807 },
           { name = "Shadowburn", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136191 },
           { name = "Incinerate", tag = "Filler", text = "The most damage per second of casting.", icon = 135789 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 2% of the fight (it costs nothing).", icon = 135654 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -12024,32 +12047,6 @@ KP.Priority = {
           { name = "Hellfire", tag = "Packs", text = "Enemies around you; it burns you too.", icon = 135818 },
         } },
       } },
-      { level = 50, title = "Affliction Warlock", sections = {
-        { title = "Before the fight", note = "", items = {
-          { name = "Demon Armor", tag = "Keep up", text = "Armor and health regeneration.", icon = 136185 },
-        } },
-        { title = "Keep up", note = "One Bane and one Curse of yours per target (game data).", items = {
-          { name = "Curse of the Elements", tag = "Keep up", text = "Your curse, unless your group gives you another one.", icon = 615099 },
-          { name = "Bane of Agony", tag = "Keep up", text = "Your Bane: recast it as it runs out.", icon = 136139 },
-          { name = "Corruption", tag = "Once per mob", text = "Its burn outlasts the fight (about 16 sec a mob): one cast early in the fight.", icon = 136118 },
-          { name = "Immolate", tag = "Keep up", text = "Its damage over time is worth keeping on the target: cast it again as it runs out.", icon = 135817 },
-          { name = "Siphon Life", tag = "Once per mob", text = "Its burn outlasts the fight (about 16 sec a mob): one cast early in the fight.", icon = 136188 },
-        } },
-        { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Shadow Bolt", tag = "With Shadow Trance", text = "Nightfall's Shadow Trance makes your next Shadow Bolt instant: cast it right away.", icon = 136197 },
-          { name = "Wrack", tag = "Filler", text = "The most damage per second of casting.", icon = 460687 },
-        } },
-        { title = "Mana", note = "", items = {
-          { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
-        } },
-        { title = "Cooldowns", note = "", items = {
-          { name = "Amplify Curse", tag = "Cooldown", text = "Right before Bane of Agony.", icon = 136132 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Rain of Fire", tag = "Packs", text = "Channel it on a pack that stays put.", icon = 136186 },
-          { name = "Hellfire", tag = "Packs", text = "Enemies around you; it burns you too.", icon = 135818 },
-        } },
-      } },
       { level = 55, title = "Affliction Warlock", sections = {
         { title = "Before the fight", note = "", items = {
           { name = "Demon Armor", tag = "Keep up", text = "Armor and health regeneration.", icon = 136185 },
@@ -12207,6 +12204,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Shadow Bolt", tag = "Filler", text = "The most damage per mana: Searing Pain hits harder but runs you out of mana over a fight.", icon = 136197 },
+          { name = "Drain Life", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 136169 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Life Tap", tag = "For mana", text = "Health into mana when your mana runs low (the estimate counts it, with the health healed back).", icon = 136126 },
@@ -14017,7 +14015,6 @@ KP.Priority = {
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Whirlwind", tag = "On cooldown", text = "Use every time it's ready (hits up to 4 enemies).", icon = 132369 },
           { name = "Bloodthirst", tag = "On cooldown", text = "Use every time it's ready.", icon = 136012 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Flurry (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
@@ -14026,7 +14023,6 @@ KP.Priority = {
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
           { name = "Whirlwind", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132369 },
           { name = "Bloodthirst", tag = "Skip", text = "Put the rage into Execute instead.", icon = 136012 },
-          { name = "Slam", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132340 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
@@ -14783,51 +14779,11 @@ KP.Priority = {
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Whirlwind", tag = "On cooldown", text = "Use every time it's ready (hits up to 4 enemies).", icon = 132369 },
           { name = "Bloodthirst", tag = "On cooldown", text = "Use every time it's ready.", icon = 136012 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Flurry (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
-          { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Whirlwind", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132369 },
-          { name = "Bloodthirst", tag = "Skip", text = "Put the rage into Execute instead.", icon = 136012 },
-          { name = "Slam", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132340 },
-          { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
-        } },
-        { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
-          { name = "Death Wish", tag = "Cooldown", text = "On cooldown in long fights; otherwise save it for the Execute phase.", icon = 136146 },
-        } },
-        { title = "Several targets", note = "", items = {
-          { name = "Whirlwind", tag = "On cooldown", text = "Up to 4 enemies (Berserker Stance).", icon = 132369 },
-          { name = "Cleave", tag = "Rage dump", text = "Instead of Heroic Strike when 2+ enemies stand together.", icon = 132338 },
-        } },
-      } },
-      { level = 45, title = "Fury Warrior", sections = {
-        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Dual wield.", items = {
-          { name = "Furious Precision", tag = "Counts", text = "Works with this setup.", icon = 236309 },
-          { name = "Dual Wield Specialization", tag = "Counts", text = "Works with this setup.", icon = 132147 },
-        } },
-        { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
-          { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun. Needs Battle Stance: charge, then switch to Berserker Stance.", icon = 132337 },
-          { name = "Bloodrage", tag = "At the pull", text = "For rage: between pulls is best (the rage isn't lost while you wait), or whenever you're short.", icon = 132277 },
-        } },
-        { title = "Keep up", note = "Buffs and debuffs first: they make everything else hit harder.", items = {
-          { name = "Battle Shout", tag = "Keep up", text = "Refresh before it runs out (lasts 3 min).", icon = 132333 },
-          { name = "Demoralizing Shout", tag = "If no one else", text = "Early in the fight: enemies near you hit softer, so you (solo) or your tank take less damage. Skip it when another Warrior or a Druid keeps it up.", icon = 132366 },
-          { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
-        } },
-        { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
-          { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
-          { name = "Whirlwind", tag = "On cooldown", text = "Use every time it's ready (hits up to 4 enemies).", icon = 132369 },
-          { name = "Bloodthirst", tag = "On cooldown", text = "Use every time it's ready.", icon = 136012 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
-          { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Flurry (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
-          { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
-        } },
-        { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
-          { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
-          { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
           { name = "Whirlwind", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132369 },
           { name = "Bloodthirst", tag = "Skip", text = "Put the rage into Execute instead.", icon = 136012 },

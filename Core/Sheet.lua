@@ -99,7 +99,7 @@ local RATING = {
   dodge = { "CR_DODGE", nil, function() return Readable(GetDodgeChance()) end },
   parry = { "CR_PARRY", nil, function() return Readable(GetParryChance()) end },
   block = { "CR_BLOCK", nil, function() return Readable(GetBlockChance()) end },
-  defense = { "CR_DEFENSE_SKILL" }, expertise = { "CR_EXPERTISE" },
+  defense = { "CR_DEFENSE_SKILL" }, expertise = { "CR_EXPERTISE", nil, function() return Readable((GetExpertise())) end },
 }
 
 function Sheet.Have(key)

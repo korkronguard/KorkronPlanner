@@ -70,6 +70,7 @@ local EFFECT_STATS = {
   { "spellHitPct", "spell hit chance" }, { "dodgePct", "dodge chance" }, { "parryPct", "parry chance" },
   { "blockPct", "block chance" }, { "hastePct", "attack speed" }, { "meleeHastePct", "melee attack speed" },
   { "rangedHastePct", "ranged attack speed" }, { "castHastePct", "casting speed" }, { "defenseSkill", "Defense" },
+  { "expertisePct", "expertise" },
   { "meleeAttackPower", "Melee attack power" },
 }
 local STAT_NAME, EFFECT_KEY = {}, {}

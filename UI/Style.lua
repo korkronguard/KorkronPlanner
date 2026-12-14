@@ -57,6 +57,7 @@ local function Tex(parent, layer, name, w, h)
     if h ~= false then tex:SetHeight(h or ph / 2) end
     return tex
 end
+Style.Tex = Tex
 
 local function Tint(parts, color, alpha)
     for _, tex in ipairs(parts) do

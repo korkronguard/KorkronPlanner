@@ -200,7 +200,7 @@ local function WhiteHits(ctx, tal)
   local suppress = CritSuppression(ctx)
   local c = math.max(0, sheet.crit - suppress) / 100
   local haste = TalentValue(ctx, "Flurry") * (1 - (1 - c) ^ 4)
-  local deepRate = TalentValue(ctx, "Deep Wounds") / 100
+  local deepRate = sheet.mh and TalentValue(ctx, "Deep Wounds") / 100 or 0
   local function Swing(item, label, mult)
     local apBonus = (sheet.ap / 14) * item.speed
     local scale = mult * (1 + tal.dmgPct / 100) * (1 - mit)
@@ -213,12 +213,7 @@ local function WhiteHits(ctx, tal)
     local perSwing = avg * (hit + crit * 2 + glance * RULES.glanceDamage[d + 1]) / 100
     local effSpeed = item.speed / ((1 + haste / 100) * (1 + sheet.meleeHaste / 100))
     local swings = label == "Main hand" and 1 + tal.extraAttack or 1
-    local deepWounds = 0
-    if deepRate > 0 and label == "Main hand" then
-      local critsPerSec = (crit / 100) / effSpeed + 0.25 * math.max(0, sheet.crit - suppress) / 100
-      local uptime = math.min(1, critsPerSec * 12)
-      deepWounds = uptime * deepRate * ((item.min + item.max) / 2 + (sheet.ap / 14) * item.speed) / 12
-    end
+    local deepWounds = deepRate * (item.min + item.max) / 2 * (crit / 100) * swings / effSpeed
     table.insert(out, { label = label, twoHand = item.twoHand, avg = avg, speed = item.speed, effSpeed = effSpeed, perSwing = perSwing,
       dps = perSwing * swings / effSpeed, miss = miss, dodge = t.dodge, parry = t.parry, glance = glance, crit = crit, hit = hit,
       deepWounds = deepWounds })
@@ -336,7 +331,8 @@ local function Ability(ctx, tal, name, n)
   local function Pct(op) return mods.pct[op] or 0 end
   local durMs = math.max(0, (rank.durMs + Flat(1)) * (1 + Pct(1) / 100))
   local r = EffectDamage(name, rank, ctx, durMs, ability.offHand and "offHand" or "mainHand", n)
-  if ability.bothHands and ctx.sheet.oh then
+  local bothHands = ability.bothHands and ctx.sheet.oh and true or false
+  if bothHands then
     local oh = EffectDamage(name, rank, ctx, durMs, "offHand", n)
     local share = 0.5 * (1 + tal.offhandPct / 100)
     r.dmin, r.dmax = r.dmin + oh.dmin * share, r.dmax + oh.dmax * share
@@ -382,6 +378,7 @@ local function Ability(ctx, tal, name, n)
     cdMs = math.max(0, (rank.cdMs + Flat(11)) * (1 + Pct(11) / 100)),
     cost = math.max(0, (rank.cost + Flat(14)) * (1 + Pct(14) / 100)) / (data.power == "rage" and 10 or 1),
     dmax = dmax, avg = avg, land = land, critChance = math.min(100, critChance), critMult = critMult, hits = r.hits,
+    melee = not isSpell, bothHands = bothHands,
     extraPerRage = amp and amp * 10 * dmgMult * mit or 0, threatMult = tal.threatMult * (1 + Pct(2) / 100),
     energy = rank.energy or 0,
   }
@@ -489,7 +486,7 @@ local function Attacks(ctx, white, use, state, add)
     if f < 0.01 then return 0 end
     state.rage = state.rage - f * needRage
     gcd = gcd - f * needTime
-    add(a.name, f * perSec * dmg)
+    add(a.name, f * perSec * dmg, f * perSec)
     return f
   end
   local rend, op, slam = use("Rend"), use("Overpower"), use("Slam")
@@ -535,6 +532,30 @@ local function Attacks(ctx, white, use, state, add)
     return x.order < y.order
   end)
   for _, c in ipairs(list) do Take(c.a, c.perSec, c.dmg) end
+end
+
+local function DeepWoundsLanded(ctx)
+  local T = FightMs(ctx) / 1000
+  if T == math.huge then return 1 end
+  local p = RULES.deepWoundsTick
+  local k = TalentNumber(ctx, "Deep Wounds", "over (%d+) sec") / p
+  local n = T / p - 0.5
+  return math.max(0, p * n - (k - 1) * p * (1 - (1 - 1 / k) ^ n)) / T
+end
+
+local function DeepWounds(ctx, white, use, parts)
+  local share, sheet = TalentValue(ctx, "Deep Wounds") / 100, ctx.sheet
+  if share <= 0 or not sheet.mh then return 0 end
+  local function Avg(item) return (item.min + item.max) / 2 end
+  local added = 0
+  for _, w in ipairs(white) do added = added + w.deepWounds end
+  for _, p in ipairs(parts) do
+    local a = p.perSec and use(p.name)
+    if a and a.melee and a.avg > 0 then
+      added = added + p.perSec * a.land * a.critChance / 100 * share * (Avg(sheet.mh) + (a.bothHands and Avg(sheet.oh) or 0))
+    end
+  end
+  return added * DeepWoundsLanded(ctx)
 end
 
 local function CooldownShare(durMs, cdMs) return math.min(1, durMs / cdMs) end
@@ -669,10 +690,6 @@ local function ClassRotation(ctx)
   for _, w in ipairs(white) do
     table.insert(parts, { name = w.label .. " (white)", dps = w.dps })
     dps = dps + w.dps
-    if w.deepWounds > 0 then
-      table.insert(parts, { name = "Deep Wounds", dps = w.deepWounds })
-      dps = dps + w.deepWounds
-    end
   end
   local cache = {}
   local function Use(name)
@@ -682,13 +699,14 @@ local function ClassRotation(ctx)
   if ctx.class == "ROGUE" then return RogueRotation(ctx, white, Use) or { dps = dps, parts = Shown(parts), energy = EnergyRegen(ctx) } end
   local level, tank = ctx.level, ctx.stance == "defensive"
   local unbridled = TalentValue(ctx, "Unbridled Wrath") / 100
-  local offhandBonus = TalentNumber(ctx, "Dual Wield Specialization", "Rage generated by your off%-hand attacks by (%d+)%%")
+  local offhandBonus = TalentNumber(ctx, "Dual Wield Specialization", "Rage generated by your off%-hand attacks by (%d+)%%") / 100
   local function SwingRage(w)
-    return (w.twoHand and RULES.ragePerSwingSec2H or RULES.ragePerSwingSec) * w.speed * ((w.hit + w.glance + w.crit * 2) / 100) *
-      (w.label == "Off hand" and RULES.offhandRage * (1 + offhandBonus / 100) or 1)
+    local off = w.label == "Off hand"
+    local perHit = (w.twoHand and RULES.ragePerSwingSec2H or RULES.ragePerSwingSec) * w.speed * (off and RULES.offhandRage or 1)
+    return perHit * (w.hit + w.glance + w.crit * 2 + (off and offhandBonus * (w.hit + w.glance + w.crit) or 0)) / 100
   end
   local rage = 0
-  for _, w in ipairs(white) do rage = rage + (SwingRage(w) + unbridled) / w.effSpeed end
+  for _, w in ipairs(white) do rage = rage + (SwingRage(w) + unbridled * (w.hit + w.glance + w.crit) / 100) / w.effSpeed end
   if HasTalent(ctx, "Anger Management") then rage = rage + 1 / 3 end
   local reckless = TalentNumber(ctx, "Reckless Swings", "next (%d+) melee attacks") *
     TalentNumber(ctx, "Reckless Swings", "generate (%d+) additional Rage")
@@ -716,7 +734,7 @@ local function ClassRotation(ctx)
       local f = rv.cost > 0 and math.min(1, state.rage / (rv.cost * r)) or 1
       state.rage = state.rage - f * rv.cost * r
       state.gcdUsed = state.gcdUsed + f * r * 1.5
-      table.insert(parts, { name = "Revenge", dps = f * r * rv.expected })
+      table.insert(parts, { name = "Revenge", dps = f * r * rv.expected, perSec = f * r })
       dps = dps + f * r * rv.expected
     end
   end
@@ -727,11 +745,11 @@ local function ClassRotation(ctx)
     local f = perSec > 0 and math.min(1, state.rage / perSec) or 1
     state.rage = state.rage - perSec * f
     state.gcdUsed = state.gcdUsed + f * 1.5 * uses
-    table.insert(parts, { name = "Shield Slam", dps = f * slam.expected * uses })
+    table.insert(parts, { name = "Shield Slam", dps = f * slam.expected * uses, perSec = f * uses })
     dps = dps + f * slam.expected * uses
   end
-  Attacks(ctx, white, Use, state, function(name, d)
-    table.insert(parts, { name = name, dps = d })
+  Attacks(ctx, white, Use, state, function(name, d, perSec)
+    table.insert(parts, { name = name, dps = d, perSec = perSec })
     dps = dps + d
   end)
   local hs, mh = Use("Heroic Strike"), white[1]
@@ -750,9 +768,15 @@ local function ClassRotation(ctx)
     for i = firstAbilityPart, #parts do
       normal = normal + parts[i].dps
       parts[i].dps = parts[i].dps * (1 - RULES.executePhase)
+      if parts[i].perSec then parts[i].perSec = parts[i].perSec * (1 - RULES.executePhase) end
     end
     dps = dps - normal * RULES.executePhase + exDps * RULES.executePhase
-    table.insert(parts, { name = "Execute", dps = exDps * RULES.executePhase })
+    table.insert(parts, { name = "Execute", dps = exDps * RULES.executePhase, perSec = rate * RULES.executePhase })
+  end
+  local bleed = DeepWounds(ctx, white, Use, parts)
+  if bleed > 0 then
+    table.insert(parts, { name = "Deep Wounds", dps = bleed })
+    dps = dps + bleed
   end
   return { dps = dps, parts = Shown(parts), rageIncome = rageIncome }
 end
@@ -923,7 +947,7 @@ function Sim.Sheet()
   local attackSpeed = Number((UnitAttackSpeed("player")))
   local meleeHit, spellHit = Number(GetHitModifier()), Number(GetSpellHitModifier())
   local meleeRating, spellRating = Number(GetCombatRatingBonus(CR_HIT_MELEE)), Number(GetCombatRatingBonus(CR_HIT_SPELL))
-  local expertise = Number(GetCombatRatingBonus(CR_EXPERTISE))
+  local expertise = Number((GetExpertise()))
   local spellCrit = Number(GetSpellCritChance(2))
   local health = Number(UnitHealthMax("player"))
   local strength = Number((select(2, UnitStat("player", 1))))

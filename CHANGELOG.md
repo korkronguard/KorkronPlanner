@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.33.4
+
+- **Warrior damage now follows a level 60 Fury Warrior's combat log** (the DPS and Stats tabs, tooltips, bag arrows and
+  the Gear tab):
+  - **Deep Wounds** works differently on Forever: every critical strike, from either hand and from your abilities, adds
+    60% of that weapon's average damage to the bleed, which pays it out over 12 sec. Attack power doesn't add to it, and
+    what the bleed still holds when the enemy dies is lost. A dual wielder gets more from it in a long fight, and every
+    Warrior gets less from it while leveling, where fights are short.
+  - **Dual Wield Specialization's extra rage** comes on every off-hand hit that lands, a glancing blow too, and a
+    critical strike doesn't double it (the addon doubled it before).
+  - **Unbridled Wrath** gives its rage only on white hits that land, not on misses.
+- At level 60, Fury comes out 2 to 4% higher than before, Arms and Protection about 1% lower. Fury builds put their points
+  in Dual Wield Specialization sooner, and Fury's Priority lists suggest Slam at more levels: there's rage to spare for it.
+- **Agility is worth a little less to a Warrior:** at level 60 it takes 20 Agility for 1% critical strike chance, as measured
+  in the game (the addon counted about 19), and from level 16 to 59 it takes 3 to 10% more than the addon counted.
+  Tooltips, bag arrows and the Stats tab weigh it that way, and some gear lists from level 35 to 55 swap close picks.
+- **Updated for the game's December 8 update:** Undead's Touch of the Grave drains 4% of your maximum health (was 5%), and
+  tooltips and bag arrows know the three new quest rewards (Breastplate of Bloodthirst, Cap of the Scarlet Savant, Leggings
+  of Arcana).
+- **Updated for the game's December 14 update: the new raids' loot.** Tooltips, bag arrows and the Gear tab's level 60
+  lists know the drops of Hyjal Summit, Barrow Deeps and Onyxia's Lair and the Tier 1 sets as they are after Blizzard's
+  raid loot update (most of them better, the later bosses' at item level 68 to 72), and the Tier 1 sets' new four-piece
+  bonuses (Battlegear of Glory: +24 attack power).
+- **All of your expertise counts.** Deathbone Guardian's five-piece bonus (attacks dodged or parried 2% less) now counts in
+  tooltips, bag arrows and the Gear tab's lists, toward a tank's 3% too. The DPS, Stats and Abilities tabs read your whole
+  expertise from the game, the number your character sheet shows, set bonuses included, and the Stats tab's Expertise
+  rating line shows it beside your rating.
+
 ## 0.33.3
 
 - **Tooltips and bag arrows know "Unique-Equipped".** An item the game won't let you wear beside one you have on is now
