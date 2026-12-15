@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.33.5
+
+- **Tank survival now follows a Protection Warrior's raid combat logs** (the Stats tab's "Staying alive", the Formulas
+  tab's Effective health, tooltips, bag arrows and the Gear tab):
+  - **Block Value comes off last,** after armor and Defensive Stance's 10%, so each point saves a whole point on every
+    block (the addon counted 0.9 of a point in Defensive Stance).
+  - **At level 60 you're measured against a raid boss,** which swings for about 4,940 before armor (five raid bosses in the
+    logs, from Chillhowl's 2,850 to Ancient of Decay's 7,229). The addon used a dungeon boss's 1,180, against which Block
+    Value looked about four times as good as it is. For a raid Protection Warrior a point of Block Value is now worth about
+    9 armor (it was 35), a point of Stamina 22 (was 11) and a point of Defense 36 (was 15).
+- **Protection Warriors' level 60 gear lists lean toward Stamina, Defense and avoidance.** The pre-raid list still reaches
+  8% hit and 3% expertise, with about 6% more effective health for about 4.5% less damage; the raid list has about 13% more
+  effective health for the same damage. Protection Paladins' level 60 lists shift the same way, and a few tank lists below
+  60 swap close picks. Raid Protection takes Anticipation's last two points before Master of Defense's second.
+
 ## 0.33.4
 
 - **Warrior damage now follows a level 60 Fury Warrior's combat log** (the DPS and Stats tabs, tooltips, bag arrows and

@@ -414,6 +414,7 @@ local function SwingShare(sheet, sb, diff, hit, sbUse)
 end
 
 local function BossSwing(level)
+  if level >= RULES.raidBoss.level then return RULES.raidBoss.swing end
   local low, high = RULES.bossSwing[1], RULES.bossSwing[2]
   local ratio = low[2] + (high[2] - low[2]) * math.min(high[1] - low[1], math.max(0, level - low[1])) / (high[1] - low[1])
   return ratio * MobDps(level) * RULES.mobSwing
@@ -421,15 +422,17 @@ end
 
 local function MeleeTaken(sheet, tal, level, hitMult, diff)
   local armorDR = math.min(0.75, sheet.armor / (sheet.armor + 400 + 85 * level))
+  local taken = 1 + tal.damageTaken / 100
   local through = MobDps(level) * hitMult * (1 - armorDR)
-  return through * SwingShare(sheet, nil, diff, through * RULES.mobSwing, 0) * (1 + tal.damageTaken / 100)
+  return through * SwingShare(sheet, nil, diff, through * RULES.mobSwing * taken, 0) * taken
 end
 
 function Sim.Survival(ctx)
   local sheet, boss = ctx.sheet, ctx.level + 3
   local armorDR = math.min(0.75, sheet.armor / (sheet.armor + 400 + 85 * boss))
-  local share = SwingShare(sheet, ShieldBlockOf(ctx), 3, BossSwing(boss) * (1 - armorDR), RULES.shieldBlockUse)
-  return sheet.health / ((1 - armorDR) * share) / (1 + TalentEffects(ctx).damageTaken / 100)
+  local taken = 1 + TalentEffects(ctx).damageTaken / 100
+  local share = SwingShare(sheet, ShieldBlockOf(ctx), 3, BossSwing(boss) * (1 - armorDR) * taken, RULES.shieldBlockUse)
+  return sheet.health / ((1 - armorDR) * share) / taken
 end
 
 local function RageConversion(level)
