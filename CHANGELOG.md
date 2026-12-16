@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.33.6
+
+- **Blizzard's Warrior changes of December 15** (the DPS, Abilities and Stats tabs, tooltips, bag arrows, the Priority
+  and Gear tabs):
+  - **Mortal Strike** deals 150% weapon damage (it was 100%).
+  - **Spearing Strike** costs nothing and gives you 15 Rage every 15 sec, so it's pressed on cooldown, its Rage goes into
+    your other attacks, and it heads Arms' Priority list. All three Arms builds take it now: a point from Weaponmaster's
+    last rank in the raid and PvP builds, from Improved Execute's second in the solo build.
+  - Together, Arms does about 19% more damage at level 60 in raids, and solo each kill takes about 19% less time.
+  - **Enrage**: its 30% chance after any hit you take still counts while you're the one being hit. Its new, bigger bonus
+    after a critical strike against you isn't counted: enemies rarely land one.
+  - **Iron Will** has 3 ranks now: the Protection PvP build moves its 2 spare points to Enrage.
+- **Discipline Priests:** Penance heals twice as much, Soul Warding takes 60% off Power Word: Shield's cost, and Power
+  Infusion now also works on you, your shields included: about 10% more healing in raids.
+- The game data has Blizzard's December 15 hotfixes, among them the PvP gear's new item levels (68 to 70).
+
 ## 0.33.5
 
 - **Tank survival now follows a Protection Warrior's raid combat logs** (the Stats tab's "Staying alive", the Formulas

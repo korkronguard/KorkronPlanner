@@ -380,7 +380,7 @@ local function Ability(ctx, tal, name, n)
     dmax = dmax, avg = avg, land = land, critChance = math.min(100, critChance), critMult = critMult, hits = r.hits,
     melee = not isSpell, bothHands = bothHands,
     extraPerRage = amp and amp * 10 * dmgMult * mit or 0, threatMult = tal.threatMult * (1 + Pct(2) / 100),
-    energy = rank.energy or 0,
+    energy = rank.energy or 0, rage = rank.rage or 0,
   }
 end
 
@@ -718,6 +718,9 @@ local function ClassRotation(ctx)
   if blood then
     rage = rage + DATA.book.Bloodrage.rage * (1 + TalentNumber(ctx, "Improved Bloodrage", "by (%d+)%%") / 100) * (1000 / blood.cdMs)
   end
+  local spear = Use("Spearing Strike")
+  local spearRage = spear and spear.cdMs > 0 and spear.rage or 0
+  if spearRage > 0 then rage = rage + spearRage * (1000 / spear.cdMs) end
   local charge = BookRank("Charge", level)
   local pullRage = charge and (ctx.stance == "battle" or (tank and HasTalent(ctx, "Vanguard"))) and
     (charge.rage or 0) + TalentNumber(ctx, "Improved Charge", "Charge ability by (%d+)") or 0
@@ -726,6 +729,12 @@ local function ClassRotation(ctx)
   if t then rage = rage + t.rage end
   local rageIncome, firstAbilityPart = rage, #parts + 1
   local state = { rage = rage, gcdUsed = 0 }
+  if spearRage > 0 then
+    local uses = 1000 / spear.cdMs
+    state.gcdUsed = state.gcdUsed + 1.5 * uses
+    table.insert(parts, { name = "Spearing Strike", dps = spear.expected * uses, perSec = uses })
+    dps = dps + spear.expected * uses
+  end
   local own = OwnSunder(ctx)
   if own then state.rage = math.max(0, state.rage - own.ragePerSec) end
   if t then

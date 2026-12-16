@@ -5093,7 +5093,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
         } },
@@ -5110,7 +5110,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5128,7 +5128,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5480,7 +5480,7 @@ KP.Priority = {
           { name = "Flash of Light", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5495,7 +5495,7 @@ KP.Priority = {
           { name = "Flash of Light", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5635,7 +5635,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
         } },
@@ -5652,7 +5652,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -5670,7 +5670,7 @@ KP.Priority = {
           { name = "Holy Light", tag = "Heal", text = "", icon = 135920 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 369 to 399 healing to an ally.", icon = 135972 },
+          { name = "Holy Shock", tag = "Emergency", text = "Blasts the target with Holy energy, causing 334 to 362 Holy damage to an enemy, or 738 to 798 healing to an ally.", icon = 135972 },
           { name = "Divine Favor", tag = "Emergency", text = "When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance.", icon = 135915 },
           { name = "Lay on Hands", tag = "Emergency", text = "Heals a friendly target for an amount equal to the Paladin's maximum health and restores 550 of their mana.", icon = 135928 },
           { name = "Divine Shield", tag = "Emergency", text = "Protects the paladin from all damage and spells for 12 sec, but reduces all damage you deal by 50%.", icon = 135896 },
@@ -6258,35 +6258,19 @@ KP.Priority = {
         } },
       } },
       { level = 30, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
-          { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
-          { name = "Heal", tag = "Heal", text = "", icon = 135915 },
-          { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
-          { name = "Power Word: Shield", tag = "Cooldown", text = "", icon = 135940 },
-        } },
-        { title = "When someone is about to die", note = "", items = {
-          { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-        } },
-        { title = "Mana", note = "", items = {
-          { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
-        } },
-        { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
-          { name = "Prayer of Healing", tag = "Group", text = "A powerful prayer that heals the target and their party for 631 to 667.", icon = 135943 },
-        } },
-      } },
-      { level = 35, title = "Discipline Priest", sections = {
-        { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
-          { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
-          { name = "Heal", tag = "Heal", text = "", icon = 135915 },
-          { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
+          { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
+          { name = "Heal", tag = "Heal", text = "", icon = 135915 },
+          { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6296,18 +6280,21 @@ KP.Priority = {
         } },
       } },
       { level = 40, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6317,18 +6304,21 @@ KP.Priority = {
         } },
       } },
       { level = 45, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6338,18 +6328,21 @@ KP.Priority = {
         } },
       } },
       { level = 55, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Main heal", text = "", icon = 135929 },
           { name = "Greater Heal", tag = "Heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6360,18 +6353,21 @@ KP.Priority = {
         } },
       } },
       { level = 60, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
           { name = "Lesser Heal", tag = "Heal", text = "", icon = 135929 },
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6840,7 +6836,7 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -6850,18 +6846,21 @@ KP.Priority = {
         } },
       } },
       { level = 60, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Heal", text = "", icon = 135929 },
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -7218,7 +7217,7 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
         } },
         { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
           { name = "Prayer of Healing", tag = "Group", text = "A powerful prayer that heals the target and their party for 631 to 667.", icon = 135943 },
@@ -7234,7 +7233,7 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -7254,8 +7253,8 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -7265,18 +7264,21 @@ KP.Priority = {
         } },
       } },
       { level = 45, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Heal", text = "", icon = 135929 },
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -7286,18 +7288,21 @@ KP.Priority = {
         } },
       } },
       { level = 60, title = "Discipline Priest", sections = {
+        { title = "Keep up and use on cooldown", note = "From the healing estimate: worth their time and mana for you.", items = {
+          { name = "Power Word: Shield", tag = "Shield", text = "", icon = 135940 },
+        } },
         { title = "Your heals by the numbers", note = "Most efficient first. When mana is tight, lean on the top of this list; when someone is dropping fast, the biggest heal wins.", items = {
+          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
           { name = "Lesser Heal", tag = "Heal", text = "", icon = 135929 },
           { name = "Greater Heal", tag = "Main heal", text = "", icon = 135913 },
           { name = "Renew", tag = "Heal", text = "", icon = 135953 },
           { name = "Heal", tag = "Heal", text = "", icon = 135915 },
           { name = "Flash Heal", tag = "Heal", text = "", icon = 135907 },
-          { name = "Power Word: Shield", tag = "Heal", text = "", icon = 135940 },
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Power Word: Shield", tag = "Emergency", text = "Draws on the soul of the party member to shield them, absorbing 928 damage.", icon = 135940 },
-          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 425 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
-          { name = "Power Infusion", tag = "Emergency", text = "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
+          { name = "Penance", tag = "Emergency", text = "Launches a volley of holy light at the target, causing 92 Holy damage to an enemy, or 850 healing to an ally, instantly and every 1 sec for 2 sec.", icon = 237545 },
+          { name = "Power Infusion", tag = "Emergency", text = "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.", icon = 135939 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Inner Focus", tag = "Mana", text = "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.", icon = 135863 },
@@ -9685,7 +9690,7 @@ KP.Priority = {
           { name = "Lesser Healing Wave", tag = "Heal", text = "", icon = 136043 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.", icon = 252995 },
+          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.", icon = 252995 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
@@ -9706,10 +9711,10 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Nature's Swiftness", tag = "Emergency", text = "When activated, your next Nature spell with a casting time less than 10 sec.", icon = 136076 },
-          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.", icon = 252995 },
+          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.", icon = 252995 },
         } },
         { title = "Mana", note = "", items = {
-          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 290 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
+          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 363 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
         } },
         { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
@@ -10120,7 +10125,7 @@ KP.Priority = {
           { name = "Nature's Swiftness", tag = "Emergency", text = "When activated, your next Nature spell with a casting time less than 10 sec.", icon = 136076 },
         } },
         { title = "Mana", note = "", items = {
-          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 290 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
+          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 363 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
         } },
         { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
@@ -10139,10 +10144,10 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Nature's Swiftness", tag = "Emergency", text = "When activated, your next Nature spell with a casting time less than 10 sec.", icon = 136076 },
-          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.", icon = 252995 },
+          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.", icon = 252995 },
         } },
         { title = "Mana", note = "", items = {
-          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 290 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
+          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 363 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
         } },
         { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
@@ -10430,7 +10435,7 @@ KP.Priority = {
           { name = "Lesser Healing Wave", tag = "Heal", text = "", icon = 136043 },
         } },
         { title = "When someone is about to die", note = "", items = {
-          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.", icon = 252995 },
+          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.", icon = 252995 },
         } },
         { title = "Mana", note = "", items = {
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
@@ -10451,10 +10456,10 @@ KP.Priority = {
         } },
         { title = "When someone is about to die", note = "", items = {
           { name = "Nature's Swiftness", tag = "Emergency", text = "When activated, your next Nature spell with a casting time less than 10 sec.", icon = 136076 },
-          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.", icon = 252995 },
+          { name = "Riptide", tag = "Emergency", text = "Heals a friendly target for 805 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.", icon = 252995 },
         } },
         { title = "Mana", note = "", items = {
-          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 290 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
+          { name = "Mana Tide Totem", tag = "Mana", text = "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 363 mana every 3 seconds to group members within 30 yards.", icon = 135861 },
           { name = "Mana Spring Totem", tag = "Mana", text = "Summons a Mana Spring Totem with 5 health at the feet of the caster for 5 min that restores 10 mana every 2 seconds to group members within 30 yards.", icon = 136053 },
         } },
         { title = "Group healing", note = "Not in the one-target estimate: use these when several people are hurt.", items = {
@@ -12615,9 +12620,6 @@ KP.Priority = {
         } },
       } },
       { level = 25, title = "Arms Warrior", sections = {
-        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Two-hander.", items = {
-          { name = "Two-Handed Weapon Specialization", tag = "Counts", text = "Works with this setup.", icon = 132400 },
-        } },
         { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
           { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun.", icon = 132337 },
           { name = "Bloodrage", tag = "At the pull", text = "For rage: between pulls is best (the rage isn't lost while you wait), or whenever you're short.", icon = 132277 },
@@ -12628,6 +12630,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 15 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -12636,6 +12639,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -12662,6 +12666,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 18 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -12670,6 +12675,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -12699,6 +12705,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12706,6 +12713,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
@@ -12734,6 +12742,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12742,11 +12751,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -12772,6 +12782,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12780,11 +12791,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -12810,6 +12822,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12818,6 +12831,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
@@ -12851,6 +12865,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12859,11 +12874,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
@@ -12891,6 +12907,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -12899,11 +12916,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
@@ -13505,9 +13523,6 @@ KP.Priority = {
         } },
       } },
       { level = 25, title = "Arms Warrior", sections = {
-        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Two-hander.", items = {
-          { name = "Two-Handed Weapon Specialization", tag = "Counts", text = "Works with this setup.", icon = 132400 },
-        } },
         { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
           { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun.", icon = 132337 },
           { name = "Bloodrage", tag = "At the pull", text = "For rage: between pulls is best (the rage isn't lost while you wait), or whenever you're short.", icon = 132277 },
@@ -13518,6 +13533,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 15 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -13526,6 +13542,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -13552,6 +13569,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 18 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -13560,6 +13578,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -13589,6 +13608,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13596,6 +13616,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
@@ -13624,6 +13645,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13632,11 +13654,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -13662,6 +13685,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13670,11 +13694,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -13700,6 +13725,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13708,6 +13734,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
@@ -13741,6 +13768,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13749,11 +13777,12 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
@@ -13782,6 +13811,7 @@ KP.Priority = {
           { name = "Rend", tag = "Keep up", text = "Keep it on the target: Bloodthrill needs it. Don't renew it on a target that's about to die.", icon = 132155 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges or Bloodthrill procs. Cheap and can't be dodged.", icon = 132223 },
           { name = "Slam", tag = "On cooldown", text = "Use on cooldown: with Improved Slam it no longer delays your swing.", icon = 132340 },
@@ -13790,6 +13820,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
@@ -14326,9 +14357,6 @@ KP.Priority = {
         } },
       } },
       { level = 25, title = "Arms Warrior", sections = {
-        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Two-hander.", items = {
-          { name = "Two-Handed Weapon Specialization", tag = "Counts", text = "Works with this setup.", icon = 132400 },
-        } },
         { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
           { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun.", icon = 132337 },
           { name = "Bloodrage", tag = "At the pull", text = "For rage: between pulls is best (the rage isn't lost while you wait), or whenever you're short.", icon = 132277 },
@@ -14339,6 +14367,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 15 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -14347,6 +14376,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -14373,6 +14403,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 18 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -14381,6 +14412,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -14409,6 +14441,7 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 18 sec. Don't renew it on a target that's about to die.", icon = 132155 },
@@ -14417,6 +14450,7 @@ KP.Priority = {
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -14445,21 +14479,23 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 21 sec. Don't renew it on a target that's about to die.", icon = 132155 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Mortal Strike", tag = "On cooldown", text = "Use every time it's ready.", icon = 132355 },
+          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -14484,21 +14520,23 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 21 sec. Don't renew it on a target that's about to die.", icon = 132155 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Mortal Strike", tag = "On cooldown", text = "Use every time it's ready.", icon = 132355 },
+          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Several targets", note = "", items = {
@@ -14523,15 +14561,17 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 21 sec. Don't renew it on a target that's about to die.", icon = 132155 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Mortal Strike", tag = "On cooldown", text = "Use every time it's ready.", icon = 132355 },
+          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -14565,21 +14605,23 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 21 sec. Don't renew it on a target that's about to die.", icon = 132155 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Mortal Strike", tag = "On cooldown", text = "Use every time it's ready.", icon = 132355 },
+          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
+          { name = "Mortal Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132355 },
           { name = "Slam", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132340 },
           { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
-          { name = "Mortal Strike", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132355 },
           { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
         } },
         { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
@@ -14607,15 +14649,17 @@ KP.Priority = {
           { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
         } },
         { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Spearing Strike", tag = "On cooldown", text = "Free, and it gives you 15 Rage: press it first. Much stronger against Giants, Dragonkin, mounted targets and anything with a physical absorb up.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Only after the target dodges. Cheap and can't be dodged.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "When it isn't on the target and the target will live through most of its 21 sec. Don't renew it on a target that's about to die.", icon = 132155 },
-          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Mortal Strike", tag = "On cooldown", text = "Use every time it's ready.", icon = 132355 },
+          { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
         } },
         { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Spearing Strike", tag = "Still on cooldown", text = "Keep using it: with your gear it beats Execute per rage.", icon = 135124 },
           { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
           { name = "Overpower", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132223 },
           { name = "Rend", tag = "If missing", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132155 },
@@ -14896,6 +14940,9 @@ KP.Priority = {
         } },
       } },
       { level = 15, title = "Protection Warrior, tanking", sections = {
+        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Sword and board.", items = {
+          { name = "Shield Specialization", tag = "Counts", text = "Works with this setup.", icon = 134952 },
+        } },
         { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
           { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun. Needs Battle Stance: charge, then switch to Defensive Stance.", icon = 132337 },
           { name = "Bloodrage", tag = "At the pull", text = "Rage to start with; between pulls is best, so the rage isn't lost while you wait.", icon = 132277 },
@@ -14945,6 +14992,7 @@ KP.Priority = {
       { level = 25, title = "Protection Warrior, tanking", sections = {
         { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Sword and board.", items = {
           { name = "Shield Specialization", tag = "Counts", text = "Works with this setup.", icon = 134952 },
+          { name = "Master of Defense", tag = "Counts", text = "Works with this setup.", icon = 132359 },
         } },
         { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
           { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun. Vanguard: usable in Defensive Stance.", icon = 132337 },
@@ -15063,7 +15111,7 @@ KP.Priority = {
           { name = "Shield Wall", tag = "Emergency", text = "60% less damage for 12 sec.", icon = 132362 },
         } },
       } },
-      { level = 50, title = "Protection Warrior, tanking", sections = {
+      { level = 45, title = "Protection Warrior, tanking", sections = {
         { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Sword and board.", items = {
           { name = "Shield Specialization", tag = "Counts", text = "Works with this setup.", icon = 134952 },
           { name = "Master of Defense", tag = "Counts", text = "Works with this setup.", icon = 132359 },
