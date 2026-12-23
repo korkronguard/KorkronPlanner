@@ -2626,8 +2626,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Frost Mage", sections = {
@@ -2649,7 +2649,7 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
+          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
           { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 30% of the fight (it costs nothing).", icon = 135473 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
@@ -2685,7 +2685,8 @@ KP.Priority = {
           { name = "Ice Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Frostbolt", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 135846 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Cold Snap", tag = "Cooldown", text = "Finishes your other Frost cooldowns (Ice Barrier, Ice Lance, Cone of Cold...).", icon = 135865 },
@@ -2860,8 +2861,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Fire Mage", sections = {
@@ -2920,7 +2921,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
-          { name = "Frostbolt", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 135846 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 16% of the fight (it costs nothing).", icon = 135466 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -2942,7 +2943,7 @@ KP.Priority = {
           { name = "Scorch", tag = "Keep 5 stacks", text = "Build the stacks at the start, then one Scorch before they run out.", icon = 135827 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135827 },
           { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
@@ -3107,8 +3108,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Arcane Mage", sections = {
@@ -3255,12 +3256,12 @@ KP.Priority = {
           { name = "Mage Armor", tag = "Keep up", text = "For your mana. Ice Armor instead when you're the one being hit.", icon = 135991 },
         } },
         { title = "Keep up", note = "Stacks and burns worth keeping on the target.", items = {
-          { name = "Arcane Blast", tag = "Skip", text = "Each one costs more than the last: the estimate does more with your mana without it.", icon = 135735 },
+          { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Arcane Missiles", tag = "With Missile Barrage", text = "When Missile Barrage lights up, your next Arcane Missiles is free and twice as fast: use it.", icon = 136096 },
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 29% of the fight (it costs nothing).", icon = 135471 },
+          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 32% of the fight (it costs nothing).", icon = 135471 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Arcane Power", tag = "Cooldown", text = "On cooldown, together with your other cooldowns.", icon = 136048 },
@@ -3368,8 +3369,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Frost Mage", sections = {
@@ -3391,7 +3392,7 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
+          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
           { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 30% of the fight (it costs nothing).", icon = 135473 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
@@ -3427,7 +3428,8 @@ KP.Priority = {
           { name = "Ice Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Frostbolt", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 135846 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Cold Snap", tag = "Cooldown", text = "Finishes your other Frost cooldowns (Ice Barrier, Ice Lance, Cone of Cold...).", icon = 135865 },
@@ -3601,8 +3603,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Fire Mage", sections = {
@@ -3689,8 +3691,8 @@ KP.Priority = {
           { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 13% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -3712,8 +3714,8 @@ KP.Priority = {
           { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 21% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 33% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -3838,8 +3840,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Arcane Mage", sections = {
@@ -3926,8 +3928,8 @@ KP.Priority = {
           { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 13% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 27% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -3949,8 +3951,8 @@ KP.Priority = {
           { name = "Arcane Blast", tag = "1 per 18 sec", text = "Open every 18 sec with an Arcane Blast: the stacks give your other spells spell damage for the rest of that time. Each one costs more than the last: that many is the estimate's best for your mana.", icon = 135735 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 21% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 32% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -4024,8 +4026,8 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Arcane Missiles", tag = "With Missile Barrage", text = "When Missile Barrage lights up, your next Arcane Missiles is free and twice as fast: use it.", icon = 136096 },
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 21% of the fight (it costs nothing).", icon = 135654 },
+          { name = "Scorch", tag = "Filler", text = "The most damage per mana: Fireball hits harder but runs you out of mana over a fight.", icon = 135827 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 30% of the fight (it costs nothing).", icon = 135654 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Presence of Mind", tag = "Cooldown", text = "Your next spell is instant: use it on your longest cast.", icon = 136031 },
@@ -4077,8 +4079,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Frost Mage", sections = {
@@ -4087,7 +4089,7 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
+          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
           { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 75% of the fight (it costs nothing).", icon = 135473 },
         } },
         { title = "Several targets", note = "", items = {
@@ -4136,8 +4138,8 @@ KP.Priority = {
           { name = "Ice Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per second of casting.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 4% of the fight (it costs nothing).", icon = 135466 },
+          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 13% of the fight (it costs nothing).", icon = 135466 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Cold Snap", tag = "Cooldown", text = "Finishes your other Frost cooldowns (Ice Barrier, Ice Lance, Cone of Cold...).", icon = 135865 },
@@ -4309,8 +4311,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Fire Mage", sections = {
@@ -4369,7 +4371,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Scorch", tag = "Filler", text = "The most damage per second of casting.", icon = 135827 },
-          { name = "Frostbolt", tag = "When mana runs low", text = "The cheaper filler, mixed in so your mana lasts the fight.", icon = 135846 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 17% of the fight (it costs nothing).", icon = 135466 },
         } },
         { title = "Mana", note = "Both are counted in the estimate.", items = {
           { name = "Evocation", tag = "When mana runs low", text = "Channel it when your mana runs low.", icon = 136075 },
@@ -4539,8 +4541,8 @@ KP.Priority = {
           { name = "Frost Armor", tag = "Keep up", text = "Armor for when something reaches you.", icon = 135843 },
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
-          { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 77% of the fight (it costs nothing).", icon = 135139 },
+          { name = "Arcane Missiles", tag = "Filler", text = "The most damage per second of casting.", icon = 136096 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 76% of the fight (it costs nothing).", icon = 135139 },
         } },
       } },
       { level = 15, title = "Arcane Mage", sections = {
@@ -4631,7 +4633,7 @@ KP.Priority = {
         } },
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Frostbolt", tag = "Filler", text = "The most damage per mana: Arcane Missiles hits harder but runs you out of mana over a fight.", icon = 135846 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 10% of the fight (it costs nothing).", icon = 135469 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 11% of the fight (it costs nothing).", icon = 135469 },
         } },
         { title = "Cooldowns", note = "", items = {
           { name = "Presence of Mind", tag = "Cooldown", text = "Your next spell is instant: use it on your longest cast.", icon = 136031 },
@@ -6571,7 +6573,7 @@ KP.Priority = {
         { title = "Spell priority", note = "Press the first one that's ready.", items = {
           { name = "Mind Blast", tag = "On cooldown", text = "Does more per second of casting than your filler.", icon = 136224 },
           { name = "Smite", tag = "Filler", text = "The most damage per second of casting.", icon = 135924 },
-          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 13% of the fight (it costs nothing).", icon = 135473 },
+          { name = "Wand", tag = "Out of mana", text = "When your mana is gone: the estimate has you on your wand 11% of the fight (it costs nothing).", icon = 135473 },
           { name = "Devouring Plague", tag = "Mana to spare", text = "More damage per second of casting than Smite, but less per mana: cast it when your mana can spare it.", icon = 252997 },
         } },
       } },

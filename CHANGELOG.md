@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.33.7
+
+- **The game data has the new game version of December 22 and Blizzard's hotfixes of December 16 to 22:**
+  - **Mages:** Fireball, Pyroblast, Scorch, Fire Blast, Arcane Missiles, Arcane Blast and Arcane Wrath hit 9 to 19% harder:
+    Mages do 6 to 18% more damage at level 60.
+  - **Items:** the Tier 1 helms are item level 70 and four Tier 1 cloth chests 72, and 30 new Barrow Deeps epics are in the
+    Gear tab's lists (Arms and Fury at 60 now wear Pauldrons of Shattered Summits).
+  - **Enrage**'s bigger bonus after a critical strike against you works in the game now (5 to 25%). It still isn't
+    counted: enemies rarely land one.
+- **Bonuses that only work in some places don't count everywhere any more** (tooltips, bag arrows, the Gear tab):
+  Pauldrons of Shattered Summits' Strength in Mountainous areas, Phantomspeaker Mask's healing in Haunted areas, a Royal
+  Seal of Eldre'Thalas' Spirit underground and six more. The game's own item stats leave them out too.
+- Some Mage and Holy Priest leveling builds take a few points in a different order (the same talents in the end).
+
 ## 0.33.6
 
 - **Blizzard's Warrior changes of December 15** (the DPS, Abilities and Stats tabs, tooltips, bag arrows, the Priority
