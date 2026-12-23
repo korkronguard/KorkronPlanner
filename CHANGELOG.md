@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.33.8
+
+- **Raid bosses hit softer since Blizzard's cuts of December 16, and tank survival follows** (the Stats tab's "Staying
+  alive", the Formulas tab's Effective health, tooltips, bag arrows and the Gear tab): at level 60 you're measured against
+  a raid boss that swings for about 3,500 before armor (it was 4,940). That comes from a Protection Warrior's tanking log
+  of December 22 in The Barrow Deeps (eight bosses, from Darlissa's 1,820 to Sonya Darkhallow's 3,920), and from Hyjal
+  Summit's bosses and Onyxia as measured before, less Blizzard's cuts.
+  - A block takes the same Block Value off a smaller swing, so Block Value is worth more: about a third more in
+    Protection Warriors' gear lists, 40 to 60% more in Protection Paladins'.
+  - At level 60 the Protection Warrior's leveling and PvP lists wear Dreadnaught Waistguard and the Royal Seal of
+    Eldre'Thalas, and the Protection Paladin's list adds the Justice Greathelm and Chestguard for their block chance.
+- **Your Defense skill is shared with the planner too** (the character sheet's "Defense 290/300 +24"): it grows as
+  you're hit, and when it's behind your level it can lower your dodge, which the planner needs to tell apart from
+  Agility's share. Nothing else about what's shared changes.
+
 ## 0.33.7
 
 - **The game data has the new game version of December 22 and Blizzard's hotfixes of December 16 to 22:**

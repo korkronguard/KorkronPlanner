@@ -3,7 +3,7 @@ local _, KP = ...
 local Snapshot = {}
 KP.Snapshot = Snapshot
 
-local VERSION = 6
+local VERSION = 7
 local DELAY = 5
 local SCHOOLS = { 2, 3, 4, 5, 6, 7 }
 local RATINGS = { "CR_DEFENSE_SKILL", "CR_DODGE", "CR_PARRY", "CR_BLOCK", "CR_HIT_MELEE", "CR_HIT_RANGED",
@@ -127,6 +127,7 @@ local function Body()
     FromStat("GetCritChanceFromAgility"), FromStat("GetSpellCritChanceFromIntellect"), FromStat("GetDodgeChanceFromAgility"),
     Pet(),
     num(GetShapeshiftFormID()), All(UnitDamage("player")), All(UnitAttackSpeed("player")), Forms(),
+    All(UnitDefenseSkill("player")),
   }, ";")
 end
 

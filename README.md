@@ -77,8 +77,8 @@ A few seconds after you log in, level up, change gear, change talents or call yo
 dungeon or raid), the addon notes your character's:
 
 - class, race and level
-- stats: strength, agility, stamina, intellect, spirit, health, mana, armor, crit, hit, dodge, parry, block, attack
-  power, spell power, healing, mana regeneration and combat ratings, your melee damage and swing time, and the stance
+- stats: strength, agility, stamina, intellect, spirit, health, mana, armor, crit, hit, dodge, parry, block, defense,
+  attack power, spell power, healing, mana regeneration and combat ratings, your melee damage and swing time, and the stance
   or form you're in (Druids: also your melee damage in Cat and Bear Form, so the planner learns how your weapon counts
   there)
 - the items you wear (with enchants) and your talent points
