@@ -14104,6 +14104,43 @@ KP.Priority = {
           { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
           { name = "Whirlwind", tag = "On cooldown", text = "Use every time it's ready (hits up to 4 enemies).", icon = 132369 },
           { name = "Bloodthirst", tag = "On cooldown", text = "Use every time it's ready.", icon = 136012 },
+          { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds and Flurry (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
+          { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },
+        } },
+        { title = "Below 20% health: Execute phase", note = "The order changes: rage is worth more in Execute than almost anywhere else.", items = {
+          { name = "Victory Rush", tag = "When it lights up", text = "Keep using it: with your gear it beats Execute per rage.", icon = 132342 },
+          { name = "Execute", tag = "Spam", text = "Every global cooldown. All your rage goes in: each extra point adds damage.", icon = 135358 },
+          { name = "Whirlwind", tag = "Skip", text = "Put the rage into Execute instead.", icon = 132369 },
+          { name = "Bloodthirst", tag = "Skip", text = "Put the rage into Execute instead.", icon = 136012 },
+          { name = "Heroic Strike", tag = "Stop", text = "Don't: every rage point is worth more in Execute.", icon = 132282 },
+        } },
+        { title = "Cooldowns", note = "Long cooldowns: line them up with each other and with the Execute phase.", items = {
+          { name = "Death Wish", tag = "Cooldown", text = "On cooldown in long fights; otherwise save it for the Execute phase.", icon = 136146 },
+          { name = "Recklessness", tag = "Cooldown", text = "Once per fight: at the start of the Execute phase (Berserker Stance).", icon = 132109 },
+        } },
+        { title = "Several targets", note = "", items = {
+          { name = "Whirlwind", tag = "On cooldown", text = "Up to 4 enemies (Berserker Stance).", icon = 132369 },
+          { name = "Cleave", tag = "Rage dump", text = "Instead of Heroic Strike when 2+ enemies stand together.", icon = 132338 },
+        } },
+      } },
+      { level = 60, title = "Fury Warrior", sections = {
+        { title = "Your weapon talents", note = "Talents that depend on what you hold, checked against Dual wield.", items = {
+          { name = "Furious Precision", tag = "Counts", text = "Works with this setup.", icon = 236309 },
+          { name = "Dual Wield Specialization", tag = "Counts", text = "Works with this setup.", icon = 132147 },
+        } },
+        { title = "Start of the fight", note = "Out of combat, with an enemy targeted.", items = {
+          { name = "Charge", tag = "Opener", text = "Out of combat only: rush in for rage and a short stun. Needs Battle Stance: charge, then switch to Berserker Stance.", icon = 132337 },
+          { name = "Bloodrage", tag = "At the pull", text = "For rage: between pulls is best (the rage isn't lost while you wait), or whenever you're short.", icon = 132277 },
+        } },
+        { title = "Keep up", note = "Buffs and debuffs first: they make everything else hit harder.", items = {
+          { name = "Battle Shout", tag = "Keep up", text = "Refresh before it runs out (lasts 3 min).", icon = 132333 },
+          { name = "Demoralizing Shout", tag = "If no one else", text = "Early in the fight: enemies near you hit softer, so you (solo) or your tank take less damage. Skip it when another Warrior or a Druid keeps it up.", icon = 132366 },
+          { name = "Sunder Armor", tag = "If no tank does it", text = "Stack it to 5 on the boss, then let it be (a tank usually keeps it up).", icon = 132363 },
+        } },
+        { title = "Attack priority", note = "Press the first one that's ready. Within this group the order is damage per rage with your current talents and gear.", items = {
+          { name = "Victory Rush", tag = "When it lights up", text = "Free, for 20 sec after a kill: use it when you're missing health, or before it runs out.", icon = 132342 },
+          { name = "Whirlwind", tag = "On cooldown", text = "Use every time it's ready (hits up to 4 enemies).", icon = 132369 },
+          { name = "Bloodthirst", tag = "On cooldown", text = "Use every time it's ready.", icon = 136012 },
           { name = "Slam", tag = "On cooldown", text = "Press it right after a swing: its cast holds back your next one.", icon = 132340 },
           { name = "Hamstring", tag = "Spare rage", text = "Only with rage left after the attacks above: a cheap extra hit whose crits set off Deep Wounds and Flurry (and a Shaman's Windfury Totem can proc on it).", icon = 132316 },
           { name = "Heroic Strike", tag = "Rage dump", text = "Only with rage left over after the attacks above (it replaces your next swing).", icon = 132282 },

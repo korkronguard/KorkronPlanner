@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.33.10
+
+- **Warriors below level 60: Agility's crit and dodge are read more exactly** (the DPS, Stats, Gear and Formulas tabs,
+  tooltips and bag arrows). The guild's readings mixed in a Defense skill a few points behind its level, which lowers
+  dodge. Now 1% takes 18.2 Agility at level 55 (it was 17.6), 16.4 at 50 (15.9) and 4.2 at level 2 (4.4). Level 60 stays at
+  20.
+  - Eleven of the Gear tab's first picks for Warriors below 60 change: Fury at 50 takes Skull Splitting Crossbow, Protection
+    at 55 Greatflank Flayer.
+  - The Fury leveling build's Priority list at 55 no longer has Slam.
+- **The Formulas tab says a raid boss's 14% parry is checked:** in this week's raid logs, bosses parried 12.4% of a
+  tanking Warrior's attacks, where the rule gives 12.9% with that Warrior's expertise.
+
 ## 0.33.9
 
 - **Warlock demons count now** (the Build, Priority and Gear tabs and the upgrade arrows, for Warlocks): your demon's
@@ -604,8 +616,8 @@
     Hunter Survival (Improved Wing Clip, Counterattack, Deterrence), Druid Feral (Brutal Impact, Feral Charge), Shaman
     Elemental (Earthbound, Eye of the Storm), Warlock Demonology (Soul Link, Fel Domination). They take the crowd
     control, stuns and utility a PvE build skips. The planner can't measure a fight against a player, so these talents
-    are picked from class knowledge; Beast Mastery and Marksmanship Hunters and Elemental Shamans follow the PvP builds
-    Icy Veins publishes for WoW: Forever. Each build says which. The Gear tab ranks their gear with the planner's
+    are picked from class knowledge; Beast Mastery and Marksmanship Hunters and Elemental Shamans follow well-known PvP
+    builds for WoW: Forever. Each build says which. The Gear tab ranks their gear with the planner's
     questing numbers.
 - **Builds checked by the planner's own math:** a new search moves points wherever the math says the build gets
   better, and 22 Solo and Dungeon builds changed. For example: Arms Solo takes Improved Slam; Frost and Fire Mages take
@@ -800,7 +812,7 @@
 
 ## 0.12.0
 
-- **Better builds:** every suggested build was compared with the popular WoW: Forever guides (Icy Veins) and checked
+- **Better builds:** every suggested build was compared with the popular WoW: Forever guides and checked
   with the planner's math; 38 of the 56 builds now take better talents. A few: Destruction sacrifices its Imp for +15%
   Shadow damage, Affliction takes Suppression and Agonizing Flames, Elemental keeps a longer Flame Shock up, Warriors
   take Enrage, Beast Mastery adds Careful Aim and Rapid Killing.
