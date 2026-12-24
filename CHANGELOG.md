@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.33.9
+
+- **Warlock demons count now** (the Build, Priority and Gear tabs and the upgrade arrows, for Warlocks): your demon's
+  swings, the Imp's Firebolt and the Succubus' Lash of Pain, with Unholy Power, Improved Imp, Improved Sayaad, Soul Link,
+  Master Demonologist, Demonic Knowledge and Demonic Brand. The suggested builds keep the demon that adds the most, or
+  sacrifice one when that does more:
+  - **Demonology** in raids sacrifices the Imp and keeps a Succubus (Demonic Pact): about 517 damage a second at 60 (it
+    read 297 while none of its demon talents counted).
+  - **Affliction** and **Destruction** in raids keep a Succubus (for Destruction, sacrificing it is within 2%).
+  - The **Demonology solo** build takes Demonic Brand for 3 points of Unholy Power: your Searing Pain makes your
+    Voidwalker's next hits deal extra damage.
+- **One new item from Blizzard's December 23 hotfixes:** Doomwarden Spaulders (leather shoulders with Strength, Stamina,
+  Defense and Expertise) are in the item tooltips and the Gear tab. Feral Druids' Bear, solo Cat and PvP lists at 60 wear
+  them.
+
 ## 0.33.8
 
 - **Raid bosses hit softer since Blizzard's cuts of December 16, and tank survival follows** (the Stats tab's "Staying

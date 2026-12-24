@@ -10378,6 +10378,7 @@ KP.Items = {
   [278981] = { "finger", 60, c = { 1, 2, 3, 4, 5, 7, 8, 9, 11 }, s = { stamina = 9, intellect = 9, spellPower = 16, spellPen = 3, hit = 12 }, unique = true },
   [278985] = { "mainHand", 60, c = { 1, 2, 3, 4, 8, 9 }, w = { 57, 107, 2.4, 7 }, s = { haste = 18, spirit = -10, crit = 14, spellDamage = 61, healing = 184 } },
   [278986] = { "waist", 60, c = { 1, 2, 3, 4, 5, 7, 8, 9, 11 }, a = 62, s = { stamina = 11, spirit = 19, healing = 33, spellDamage = 11, crit = 14, intellect = 12 } },
+  [278987] = { "shoulder", 60, c = { 1, 2, 3, 4, 7, 11 }, a = 161, s = { strength = 17, expertise = 12, stamina = 24, defense = 9 } },
   [278988] = { "hands", 60, c = { 1, 2, 3, 7 }, a = 286, s = { stamina = 12, spellPower = 23, crit = 14, spellPen = 4, hit = 12 } },
   [278989] = { "waist", 60, c = { 1, 2 }, a = 458, s = { strength = 27, crit = 7, stamina = 8, spellPower = 13, intellect = 8 } },
   [278990] = { "trinket", 60, c = { 1, 2, 3, 4, 5, 7, 8, 9, 11 }, s = { hit = 11 }, fx = true, limit = 713 },
